@@ -1,24 +1,56 @@
 ﻿<!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Fluvio · Legal &amp; Support</title>
+  <title>Fluvio — Mileage, Expenses &amp; Earnings Tracker for Delivery Drivers</title>
+  <meta name="description" content="Fluvio by Fluvio Tech LLC helps independent delivery drivers track mileage for IRS taxes, log daily expenses, calculate net weekly profit, and build their Driver CV." />
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 520px; margin: 64px auto; padding: 0 20px; color: #0F172A; background: #F8FAFC; }
-    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 28px; box-shadow: 0 2px 10px rgba(15,23,42,0.04); }
-    h1 { margin: 0 0 8px; font-size: 24px; color: #0284C7; }
-    p { margin: 0 0 20px; color: #475569; font-size: 15px; line-height: 1.5; }
-    a { display: block; padding: 14px 16px; margin-bottom: 10px; border-radius: 10px; background: #F0F9FF; color: #0369A1; font-weight: 600; text-decoration: none; border: 1px solid #BAE6FD; }
-    a:hover { background: #E0F2FE; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; color: #0F172A; background: #F8FAFC; line-height: 1.6; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+    .badge { display: inline-block; background: #E0F2FE; color: #0369A1; font-weight: 700; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 16px; }
+    h1 { font-size: 40px; line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.02em; }
+    .lead { font-size: 18px; color: #475569; margin: 0 0 32px; max-width: 620px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 36px; }
+    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 20px; box-shadow: 0 2px 8px rgba(15,23,42,0.04); }
+    .card h2 { font-size: 16px; margin: 0 0 6px; color: #0F172A; }
+    .card p { font-size: 14px; color: #64748B; margin: 0; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; text-decoration: none; }
+    .btn-primary { background: #0E7EF6; color: #FFFFFF; }
+    .btn-secondary { background: #FFFFFF; color: #0F172A; border: 1px solid #CBD5E1; }
+    footer { border-top: 1px solid #E2E8F0; padding-top: 20px; font-size: 13px; color: #64748B; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    footer a { color: #0284C7; text-decoration: none; }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Fluvio</h1>
-    <p>Documentación pública oficial / Official public documentation</p>
-    <a href="./privacy.html">Política de Privacidad / Privacy Policy &rarr;</a>
-    <a href="./support.html">Soporte / Support &rarr;</a>
-  </div>
+  <main class="wrap">
+    <span class="badge">Fluvio · iOS &amp; Android</span>
+    <h1>Mileage, Expenses &amp; Real Net Profit for Delivery Drivers</h1>
+    <p class="lead">Track every delivery mile for IRS tax deductions, log daily expenses and packages delivered, and export accountant-ready PDF &amp; CSV reports.</p>
+    <section class="grid">
+      <div class="card">
+        <h2>GPS Mileage &amp; IRS Taxes</h2>
+        <p>Automatic and manual mileage tracking with live Light &amp; Satellite maps and standard IRS deduction estimates.</p>
+      </div>
+      <div class="card">
+        <h2>Net Weekly Profit</h2>
+        <p>Calculate earnings by package, stop, or route, deduct gas and daily costs, and see what you actually keep.</p>
+      </div>
+      <div class="card">
+        <h2>Driver CV &amp; Fluvio Score</h2>
+        <p>Build your verified delivery profile and export a clean 1-page PDF resume anytime.</p>
+      </div>
+    </section>
+    <div class="links">
+      <a class="btn btn-primary" href="./privacy.html">Privacy Policy / Política de Privacidad</a>
+      <a class="btn btn-secondary" href="./support.html">Support / Soporte</a>
+    </div>
+    <footer>
+      <span>&copy; 2026 Fluvio Tech LLC. All rights reserved.</span>
+      <span>Contact: <a href="mailto:soporte@fluviodrive.com">soporte@fluviodrive.com</a></span>
+    </footer>
+  </main>
 </body>
 </html>
