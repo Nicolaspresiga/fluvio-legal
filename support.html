@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fluvio · Soporte / Support</title>
+  <meta name="description" content="Centro de soporte de Fluvio: preguntas frecuentes y contacto. Fluvio support: FAQ and contact.">
+  <meta name="theme-color" content="#0E7EF6">
+  <!--
+    Email de soporte: para cambiarlo, reemplaza «soporte@fluvio.app» en este archivo y en privacy.html
+    (aparece en los enlaces mailto: y en el texto visible).
+  -->
+  <style>
+    :root {
+      --azul: #0E7EF6;
+      --azul-suave: #E0F2FE;
+      --texto: #0F172A;
+      --suave: #475569;
+      --borde: #E2E8F0;
+      --fondo: #F8FAFC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--texto);
+      background: var(--fondo);
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--borde);
+    }
+    .barra {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .marca { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: var(--texto); text-decoration: none; }
+    .marca span.logo {
+      width: 32px; height: 32px; border-radius: 9px;
+      background: linear-gradient(135deg, #12B5F5, #0E7EF6 55%, #0B5BF0);
+      color: #fff; display: grid; place-items: center; font-size: 18px; font-style: italic;
+    }
+    .idiomas { display: flex; border: 1px solid var(--borde); border-radius: 999px; overflow: hidden; }
+    .idiomas button {
+      border: 0; background: transparent; padding: 6px 14px; font: inherit; font-size: 14px;
+      font-weight: 600; color: var(--suave); cursor: pointer; min-height: 36px;
+    }
+    .idiomas button[aria-pressed="true"] { background: var(--azul); color: #fff; }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 20px 56px; }
+    h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.2; margin: 0 0 6px; }
+    .intro { color: var(--suave); font-size: 17px; margin: 0 0 20px; }
+    .contacto {
+      background: var(--azul); color: #fff; border-radius: 16px; padding: 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .contacto h2 { margin: 0 0 4px; font-size: 18px; }
+    .contacto p { margin: 0; opacity: 0.92; }
+    .contacto a.boton {
+      background: #fff; color: var(--azul); font-weight: 700; text-decoration: none;
+      padding: 10px 16px; border-radius: 999px; white-space: nowrap;
+    }
+    h2.seccion { font-size: 20px; margin: 28px 0 10px; }
+    details {
+      background: #fff; border: 1px solid var(--borde); border-radius: 14px;
+      margin: 10px 0; padding: 0 18px;
+    }
+    summary {
+      cursor: pointer; font-weight: 700; padding: 14px 0; list-style: none;
+      display: flex; justify-content: space-between; gap: 12px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--azul); font-size: 20px; line-height: 1; }
+    details[open] summary::after { content: "–"; }
+    details > div { padding: 0 0 14px; color: var(--texto); }
+    details p { margin: 0 0 8px; }
+    details p:last-child { margin: 0; }
+    a { color: var(--azul); }
+    footer { color: var(--suave); font-size: 14px; text-align: center; padding: 0 20px 32px; }
+    footer a { color: var(--suave); }
+    [data-lang="en"] { display: none; }
+    html[lang="en"] [data-lang="es"] { display: none; }
+    html[lang="en"] [data-lang="en"] { display: revert; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="barra">
+      <a class="marca" href="./support.html"><span class="logo" aria-hidden="true">F</span>Fluvio</a>
+      <div class="idiomas" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================== ESPAÑOL ============================== -->
+    <article data-lang="es">
+      <h1>Soporte de Fluvio</h1>
+      <p class="intro">Respuestas rápidas para drivers. Si no encuentras lo que buscas, escríbenos.</p>
+
+      <div class="contacto">
+        <div>
+          <h2>Escríbenos</h2>
+          <p>Respondemos en español e inglés.</p>
+        </div>
+        <a class="boton" href="mailto:soporte@fluvio.app">soporte@fluvio.app</a>
+      </div>
+
+      <h2 class="seccion">Preguntas frecuentes</h2>
+
+      <details>
+        <summary>¿Cómo cuenta Fluvio mis millas?</summary>
+        <div>
+          <p>Con el GPS de tu teléfono. Toca <strong>Iniciar trayecto</strong> o programa tu horario en <strong>Ajustes → Horario automático</strong> y Fluvio cuenta tus millas camino al warehouse, en tu ruta de entregas y de regreso a casa.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Por qué Fluvio pide la ubicación «Siempre»?</summary>
+        <div>
+          <p>Para seguir contando tus millas con la pantalla apagada mientras conduces. Fluvio solo usa la ubicación con un trayecto activo o dentro de tu horario programado. Puedes usar «Pausa personal» o quitar el permiso cuando quieras.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Mi casa o mis rutas se suben a la nube?</summary>
+        <div>
+          <p>No. Mi casa y tus recorridos GPS se guardan cifrados solo en tu teléfono. Tu cuenta respalda tus jornadas (millas por tramo, paquetes, ingresos), tus gastos y tu hoja de vida, nunca tu dirección ni tus coordenadas. Más detalles en la <a href="./privacy.html">política de privacidad</a>.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Olvidé mi contraseña</summary>
+        <div>
+          <p>En la pantalla de inicio toca <strong>¿Olvidaste tu contraseña?</strong> y escribe tu email. Abre el enlace del correo <strong>en el mismo teléfono donde tienes Fluvio instalado</strong>: la app se abrirá para que elijas una contraseña nueva (mínimo 6 caracteres).</p>
+          <p>Si el enlace venció o ya lo usaste, pide uno nuevo. Revisa también la carpeta de spam.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Cambié de teléfono, ¿pierdo mi historial?</summary>
+        <div>
+          <p>No. Inicia sesión con tu misma cuenta y Fluvio restaura tus jornadas, gastos y hoja de vida desde tu respaldo. Mi casa y los recorridos GPS no se respaldan (por privacidad): vuelve a guardar Mi casa en Ajustes.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Cómo exporto mis millas para los taxes?</summary>
+        <div>
+          <p>En <strong>Historial</strong> elige el periodo (semana, mes, año o fechas) y toca <strong>Exportar resumen PDF</strong> o <strong>Exportar CSV</strong>. Cada trayecto también tiene su comprobante en PDF.</p>
+          <p>La deducción que muestra Fluvio es un estimado con la tarifa estándar del IRS; no es asesoría fiscal. Consulta a tu preparador de impuestos.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>No me llegan los recordatorios de turno</summary>
+        <div>
+          <p>Revisa que estén activos en <strong>Ajustes → Horario automático → Recordatorios de turno</strong>, que tu horario esté activo y guardado, y que las notificaciones de Fluvio estén permitidas en los ajustes del teléfono.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Cómo elimino mi cuenta?</summary>
+        <div>
+          <p>En la app ve a <strong>Ajustes → Eliminar mi cuenta</strong> y confirma. Se borran tu perfil y tu respaldo del servidor y todos los datos del teléfono. No se puede deshacer. Si ya no tienes la app, escríbenos desde el email de tu cuenta a <a href="mailto:soporte@fluvio.app">soporte@fluvio.app</a>.</p>
+        </div>
+      </details>
+    </article>
+
+    <!-- ============================== ENGLISH ============================== -->
+    <article data-lang="en">
+      <h1>Fluvio Support</h1>
+      <p class="intro">Quick answers for drivers. If you can't find what you need, email us.</p>
+
+      <div class="contacto">
+        <div>
+          <h2>Contact us</h2>
+          <p>We reply in English and Spanish.</p>
+        </div>
+        <a class="boton" href="mailto:soporte@fluvio.app">soporte@fluvio.app</a>
+      </div>
+
+      <h2 class="seccion">Frequently asked questions</h2>
+
+      <details>
+        <summary>How does Fluvio count my miles?</summary>
+        <div>
+          <p>With your phone's GPS. Tap <strong>Start trip</strong> or set your schedule in <strong>Settings → Automatic schedule</strong> and Fluvio counts your miles to the warehouse, on your delivery route and back home.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Why does Fluvio ask for “Always” location?</summary>
+        <div>
+          <p>To keep counting your miles with the screen off while you drive. Fluvio only uses location during an active trip or within your work schedule. You can use “Personal pause” or remove the permission at any time.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Are my Home or my routes uploaded to the cloud?</summary>
+        <div>
+          <p>No. Your Home and your GPS routes are stored encrypted only on your phone. Your account backs up your shifts (miles per leg, packages, earnings), your expenses and your resume, never your address or your coordinates. More in the <a href="./privacy.html">privacy policy</a>.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>I forgot my password</summary>
+        <div>
+          <p>On the sign-in screen tap <strong>Forgot your password?</strong> and enter your email. Open the link in the email <strong>on the same phone where Fluvio is installed</strong>: the app will open so you can choose a new password (at least 6 characters).</p>
+          <p>If the link expired or was already used, request a new one. Check your spam folder too.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>I changed phones. Do I lose my history?</summary>
+        <div>
+          <p>No. Sign in with the same account and Fluvio restores your shifts, expenses and resume from your backup. Your Home and GPS routes aren't backed up (for privacy): save your Home again in Settings.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I export my miles for taxes?</summary>
+        <div>
+          <p>In <strong>History</strong> choose the period (week, month, year or dates) and tap <strong>Export summary PDF</strong> or <strong>Export CSV</strong>. Each trip also has its own PDF receipt.</p>
+          <p>The deduction Fluvio shows is an estimate using the IRS standard rate; it isn't tax advice. Check with your tax preparer.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>I'm not getting shift reminders</summary>
+        <div>
+          <p>Make sure they're on in <strong>Settings → Automatic schedule → Shift reminders</strong>, that your schedule is active and saved, and that notifications for Fluvio are allowed in your phone settings.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I delete my account?</summary>
+        <div>
+          <p>In the app go to <strong>Settings → Delete my account</strong> and confirm. Your profile and backup are erased from the server along with all the data on the phone. This can't be undone. If you no longer have the app, email us from your account's email at <a href="mailto:soporte@fluvio.app">soporte@fluvio.app</a>.</p>
+        </div>
+      </details>
+    </article>
+  </main>
+
+  <footer>
+    <a href="./privacy.html"><span data-lang="es">Política de privacidad</span><span data-lang="en">Privacy policy</span></a> · © 2026 Fluvio
+  </footer>
+
+  <script>
+    (function () {
+      var raiz = document.documentElement;
+      var botones = document.querySelectorAll("[data-set-lang]");
+      function aplicar(idioma) {
+        raiz.lang = idioma;
+        document.title = idioma === "en" ? "Fluvio · Support" : "Fluvio · Soporte";
+        for (var i = 0; i < botones.length; i++) {
+          botones[i].setAttribute("aria-pressed", String(botones[i].getAttribute("data-set-lang") === idioma));
+        }
+        try { localStorage.setItem("fluvio-lang", idioma); } catch (e) {}
+      }
+      for (var i = 0; i < botones.length; i++) {
+        botones[i].addEventListener("click", function () { aplicar(this.getAttribute("data-set-lang")); });
+      }
+      var param = new URLSearchParams(location.search).get("lang");
+      var guardado = null;
+      try { guardado = localStorage.getItem("fluvio-lang"); } catch (e) {}
+      var sistema = (navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en";
+      var elegido = param === "en" || param === "es" ? param : guardado === "en" || guardado === "es" ? guardado : sistema;
+      aplicar(elegido);
+    })();
+  </script>
+</body>
+</html>

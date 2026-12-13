@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fluvio · Política de privacidad / Privacy Policy</title>
+  <meta name="description" content="Política de privacidad de Fluvio, la app de millas para drivers de última milla. Fluvio privacy policy.">
+  <meta name="theme-color" content="#0E7EF6">
+  <style>
+    :root {
+      --azul: #0E7EF6;
+      --azul-suave: #E0F2FE;
+      --texto: #0F172A;
+      --suave: #475569;
+      --borde: #E2E8F0;
+      --fondo: #F8FAFC;
+      --verde: #059669;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--texto);
+      background: var(--fondo);
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--borde);
+    }
+    .barra {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .marca { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: var(--texto); text-decoration: none; }
+    .marca span.logo {
+      width: 32px; height: 32px; border-radius: 9px;
+      background: linear-gradient(135deg, #12B5F5, #0E7EF6 55%, #0B5BF0);
+      color: #fff; display: grid; place-items: center; font-size: 18px; font-style: italic;
+    }
+    .idiomas { display: flex; border: 1px solid var(--borde); border-radius: 999px; overflow: hidden; }
+    .idiomas button {
+      border: 0; background: transparent; padding: 6px 14px; font: inherit; font-size: 14px;
+      font-weight: 600; color: var(--suave); cursor: pointer; min-height: 36px;
+    }
+    .idiomas button[aria-pressed="true"] { background: var(--azul); color: #fff; }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 20px 56px; }
+    h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.2; margin: 0 0 6px; }
+    .fecha { color: var(--suave); font-size: 14px; margin: 0 0 20px; }
+    .intro { font-size: 17px; }
+    section {
+      background: #fff; border: 1px solid var(--borde); border-radius: 16px;
+      padding: 18px 20px; margin: 14px 0;
+    }
+    h2 { font-size: 18px; margin: 0 0 8px; }
+    p { margin: 0 0 10px; }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin: 0 0 10px; }
+    li { margin: 4px 0; }
+    .garantia { border-color: #A7F3D0; background: #ECFDF5; }
+    .garantia h2 { color: var(--verde); }
+    a { color: var(--azul); }
+    footer { color: var(--suave); font-size: 14px; text-align: center; padding: 0 20px 32px; }
+    [data-lang="en"] { display: none; }
+    html[lang="en"] [data-lang="es"] { display: none; }
+    html[lang="en"] [data-lang="en"] { display: revert; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="barra">
+      <a class="marca" href="./support.html"><span class="logo" aria-hidden="true">F</span>Fluvio</a>
+      <div class="idiomas" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================== ESPAÑOL ============================== -->
+    <article data-lang="es">
+      <h1>Política de privacidad</h1>
+      <p class="fecha">Última actualización: diciembre de 2026</p>
+      <p class="intro">Fluvio es tu herramienta personal para medir tus millas de trabajo como driver de entregas. Tus rutas, tus millas y tus datos personales son tuyos: para tu control y tus taxes.</p>
+
+      <section class="garantia">
+        <h2>Mi casa nunca sale de tu teléfono</h2>
+        <p>La dirección de <strong>Mi casa</strong> y tus <strong>recorridos GPS</strong> (los puntos de tus rutas) se guardan cifrados con AES-256 <strong>solo en tu teléfono</strong>. Nunca se suben a ningún servidor, ni siquiera al respaldo de tu cuenta. La clave de cifrado vive en el almacenamiento seguro del sistema (Keychain / Keystore).</p>
+      </section>
+
+      <section>
+        <h2>Conteo de millas y ubicación</h2>
+        <p>Fluvio usa el GPS de tu teléfono para contar tus millas de trabajo (camino al warehouse, ruta de entregas y regreso a casa) y calcular tu deducción estimada del IRS.</p>
+        <ul>
+          <li>La ubicación se usa, también con la app cerrada o en segundo plano, <strong>solo</strong> mientras tienes un trayecto activo o dentro del horario de trabajo que tú programas.</li>
+          <li>Puedes usar <strong>«Pausa personal»</strong> para que un tramo no cuente, o apagar el permiso de ubicación cuando quieras desde los ajustes del teléfono.</li>
+          <li>Las millas se calculan en tu teléfono. Al respaldo solo viajan los totales de millas por tramo, nunca las coordenadas.</li>
+          <li>Si tu cuenta pertenece a una empresa (contratista) dentro de Fluvio, esa empresa ve tu ubicación en vivo <strong>solo</strong> mientras estás en ruta entregando paquetes. Los drivers independientes nunca comparten su ubicación.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Tu cuenta y el respaldo cifrado en la nube</h2>
+        <p>Para iniciar sesión, el servidor de Fluvio guarda tu <strong>nombre</strong> y tu <strong>email</strong>; tu contraseña solo como hash seguro. Para que no pierdas tu historial si cambias o reinstalas el teléfono, Fluvio respalda en tu cuenta:</p>
+        <ul>
+          <li><strong>Tus jornadas:</strong> fecha, horas, millas por tramo, paquetes, paradas, ingreso del día y tu nota.</li>
+          <li><strong>Tus gastos:</strong> fecha, categoría, monto, si es deducible y tu nota.</li>
+          <li><strong>Tu hoja de vida profesional</strong> (si la llenas): teléfono, ciudad, estado y código postal donde trabajas, presentación, vehículo y tu Fluvio Score.</li>
+        </ul>
+        <p>El respaldo viaja cifrado (HTTPS/TLS) y queda en servidores protegidos con reglas de acceso por usuario: solo tú puedes leer tu respaldo. Usamos Supabase como proveedor de infraestructura (base de datos y autenticación); no usa tus datos para ningún otro fin.</p>
+      </section>
+
+      <section>
+        <h2>Recordatorios</h2>
+        <p>Si activas los recordatorios de turno, Fluvio agenda <strong>notificaciones locales</strong> en tu teléfono (al empezar tu horario y si una jornada sigue abierta más de 10 horas). No usamos notificaciones push ni identificadores publicitarios.</p>
+      </section>
+
+      <section>
+        <h2>Sin venta ni publicidad</h2>
+        <p>No vendemos ni compartimos tus datos con terceros, no hay publicidad ni rastreo publicitario, y no usamos herramientas de analítica de terceros.</p>
+      </section>
+
+      <section>
+        <h2>Tú decides: exportar, borrar y eliminar tu cuenta</h2>
+        <ul>
+          <li>Exporta tus millas, ingresos y gastos en PDF o CSV cuando quieras.</li>
+          <li>Elimina trayectos o gastos uno a uno (también se borran del respaldo).</li>
+          <li><strong>Ajustes → Borrar datos locales</strong> borra todo lo guardado en el teléfono (incluida Mi casa y tus recorridos GPS).</li>
+          <li><strong>Ajustes → Eliminar mi cuenta</strong>, dentro de la app, borra tu perfil y todo tu respaldo del servidor y todos los datos del teléfono. No se puede deshacer.</li>
+        </ul>
+        <p>Tus datos se conservan mientras tengas una cuenta; al eliminarla se borran.</p>
+      </section>
+
+      <section>
+        <h2>Menores de edad</h2>
+        <p>Fluvio es una herramienta de trabajo para drivers y no está dirigida a menores de edad.</p>
+      </section>
+
+      <section>
+        <h2>Contacto</h2>
+        <p>¿Preguntas sobre tu privacidad? Escríbenos a <a href="mailto:soporte@fluvio.app">soporte@fluvio.app</a>. Si cambiamos esta política, publicaremos aquí la versión nueva y actualizaremos la fecha de arriba.</p>
+        <p><a href="./support.html">Centro de soporte</a></p>
+      </section>
+    </article>
+
+    <!-- ============================== ENGLISH ============================== -->
+    <article data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="fecha">Last updated: December 2026</p>
+      <p class="intro">Fluvio is your personal tool to track your work miles as a delivery driver. Your routes, your miles and your personal data are yours: for your own control and your taxes.</p>
+
+      <section class="garantia">
+        <h2>Your Home never leaves your phone</h2>
+        <p>Your <strong>Home</strong> address and your <strong>GPS routes</strong> (the points of your trips) are stored encrypted with AES-256 <strong>only on your phone</strong>. They are never uploaded to any server, not even to your account backup. The encryption key lives in the system's secure storage (Keychain / Keystore).</p>
+      </section>
+
+      <section>
+        <h2>Mileage tracking and location</h2>
+        <p>Fluvio uses your phone's GPS to count your work miles (to the warehouse, your delivery route and back home) and to estimate your IRS mileage deduction.</p>
+        <ul>
+          <li>Location is used, even with the app closed or in the background, <strong>only</strong> while you have an active trip or are within the work schedule you set.</li>
+          <li>You can use <strong>“Personal pause”</strong> so a stretch doesn't count, or turn off the location permission at any time in your phone settings.</li>
+          <li>Miles are calculated on your phone. Only the mile totals per leg are backed up, never the coordinates.</li>
+          <li>If your account belongs to a company (contractor) on Fluvio, that company sees your live location <strong>only</strong> while you're on your delivery route. Independent drivers never share their location.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Your account and encrypted cloud backup</h2>
+        <p>To sign you in, Fluvio's server stores your <strong>name</strong> and your <strong>email</strong>; your password only as a secure hash. So you never lose your history if you change or reinstall your phone, Fluvio backs up to your account:</p>
+        <ul>
+          <li><strong>Your shifts:</strong> date, times, miles per leg, packages, stops, daily earnings and your note.</li>
+          <li><strong>Your expenses:</strong> date, category, amount, whether it's deductible and your note.</li>
+          <li><strong>Your professional resume</strong> (if you fill it in): phone, the city, state and ZIP code where you work, short intro, vehicle and your Fluvio Score.</li>
+        </ul>
+        <p>The backup travels encrypted (HTTPS/TLS) and is kept on servers protected by per-user access rules: only you can read your backup. We use Supabase as our infrastructure provider (database and authentication); it doesn't use your data for any other purpose.</p>
+      </section>
+
+      <section>
+        <h2>Reminders</h2>
+        <p>If you turn on shift reminders, Fluvio schedules <strong>local notifications</strong> on your phone (when your schedule starts and if a workday stays open for more than 10 hours). We don't use push notifications or advertising identifiers.</p>
+      </section>
+
+      <section>
+        <h2>No selling, no ads</h2>
+        <p>We don't sell or share your data with third parties, there are no ads or ad tracking, and we don't use third-party analytics tools.</p>
+      </section>
+
+      <section>
+        <h2>You're in control: export, delete and remove your account</h2>
+        <ul>
+          <li>Export your miles, earnings and expenses as PDF or CSV at any time.</li>
+          <li>Delete trips or expenses one by one (they're also removed from the backup).</li>
+          <li><strong>Settings → Delete local data</strong> erases everything stored on the phone (including your Home and your GPS routes).</li>
+          <li><strong>Settings → Delete my account</strong>, inside the app, erases your profile and your entire backup from the server and all the data on the phone. This can't be undone.</li>
+        </ul>
+        <p>Your data is kept while you have an account; deleting it erases it.</p>
+      </section>
+
+      <section>
+        <h2>Children</h2>
+        <p>Fluvio is a work tool for drivers and is not directed at minors.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>Questions about your privacy? Email us at <a href="mailto:soporte@fluvio.app">soporte@fluvio.app</a>. If we change this policy, we'll publish the new version here and update the date above.</p>
+        <p><a href="./support.html">Support center</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer>© 2026 Fluvio</footer>
+
+  <script>
+    (function () {
+      var raiz = document.documentElement;
+      var botones = document.querySelectorAll("[data-set-lang]");
+      function aplicar(idioma) {
+        raiz.lang = idioma;
+        document.title = idioma === "en" ? "Fluvio · Privacy Policy" : "Fluvio · Política de privacidad";
+        for (var i = 0; i < botones.length; i++) {
+          botones[i].setAttribute("aria-pressed", String(botones[i].getAttribute("data-set-lang") === idioma));
+        }
+        try { localStorage.setItem("fluvio-lang", idioma); } catch (e) {}
+      }
+      for (var i = 0; i < botones.length; i++) {
+        botones[i].addEventListener("click", function () { aplicar(this.getAttribute("data-set-lang")); });
+      }
+      var param = new URLSearchParams(location.search).get("lang");
+      var guardado = null;
+      try { guardado = localStorage.getItem("fluvio-lang"); } catch (e) {}
+      var sistema = (navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en";
+      var elegido = param === "en" || param === "es" ? param : guardado === "en" || guardado === "es" ? guardado : sistema;
+      aplicar(elegido);
+    })();
+  </script>
+</body>
+</html>
