@@ -3,55 +3,201 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Fluvio — Mileage, Expenses &amp; Earnings Tracker for Delivery Drivers</title>
-  <meta name="description" content="Fluvio by Fluvio Tech LLC helps independent delivery drivers track mileage for IRS taxes, log daily expenses, calculate net weekly profit, and build their Driver CV." />
+  <title>Fluvio by Fluvio Tech LLC — Mileage, Expenses &amp; Net Profit Tracker for Delivery Drivers</title>
+  <meta name="description" content="Fluvio by Fluvio Tech LLC is the mobile app for independent delivery drivers to track mileage for IRS taxes, log daily expenses and packages, and export tax-ready PDF and CSV reports." />
+  <link rel="icon" type="image/png" href="./assets/logo-fluvio.png" />
   <style>
     * { box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; color: #0F172A; background: #F8FAFC; line-height: 1.6; }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
-    .badge { display: inline-block; background: #E0F2FE; color: #0369A1; font-weight: 700; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 16px; }
-    h1 { font-size: 40px; line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.02em; }
-    .lead { font-size: 18px; color: #475569; margin: 0 0 32px; max-width: 620px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 36px; }
-    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 20px; box-shadow: 0 2px 8px rgba(15,23,42,0.04); }
-    .card h2 { font-size: 16px; margin: 0 0 6px; color: #0F172A; }
-    .card p { font-size: 14px; color: #64748B; margin: 0; }
-    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
-    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; text-decoration: none; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; margin: 0; color: #0F172A; background: #FFFFFF; line-height: 1.6; }
+    a { color: #0284C7; text-decoration: none; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid #E2E8F0; }
+    .nav { max-width: 1040px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: #0F172A; letter-spacing: -0.02em; }
+    .brand img { width: 34px; height: 34px; border-radius: 8px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; font-weight: 500; }
+    .nav-links a { color: #475569; }
+    .nav-links a:hover { color: #0E7EF6; }
+    .hero { background: linear-gradient(180deg, #F0F9FF 0%, #FFFFFF 100%); border-bottom: 1px solid #E2E8F0; }
+    .hero-inner { max-width: 1040px; margin: 0 auto; padding: 64px 20px 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: center; }
+    .pill { display: inline-block; background: #E0F2FE; color: #0369A1; font-weight: 700; font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 16px; }
+    h1 { font-size: 42px; line-height: 1.12; margin: 0 0 16px; letter-spacing: -0.025em; }
+    .lead { font-size: 18px; color: #475569; margin: 0 0 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 13px 22px; border-radius: 12px; font-weight: 600; font-size: 15px; }
     .btn-primary { background: #0E7EF6; color: #FFFFFF; }
     .btn-secondary { background: #FFFFFF; color: #0F172A; border: 1px solid #CBD5E1; }
-    footer { border-top: 1px solid #E2E8F0; padding-top: 20px; font-size: 13px; color: #64748B; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
-    footer a { color: #0284C7; text-decoration: none; }
+    .hero-art { text-align: center; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 24px; padding: 28px; box-shadow: 0 12px 32px rgba(15,23,42,0.06); }
+    .hero-art img { max-width: 100%; height: auto; }
+    .hero-caption { margin-top: 12px; font-size: 13px; color: #64748B; }
+    section.block { max-width: 1040px; margin: 0 auto; padding: 64px 20px; }
+    section.tinted { background: #F8FAFC; border-top: 1px solid #E2E8F0; border-bottom: 1px solid #E2E8F0; }
+    .section-head { max-width: 640px; margin-bottom: 36px; }
+    .section-head h2 { font-size: 30px; line-height: 1.2; margin: 0 0 10px; letter-spacing: -0.02em; }
+    .section-head p { font-size: 16px; color: #475569; margin: 0; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 24px; box-shadow: 0 2px 8px rgba(15,23,42,0.03); }
+    .card h3 { font-size: 17px; margin: 0 0 8px; color: #0F172A; }
+    .card p { font-size: 14.5px; color: #475569; margin: 0; }
+    .step-num { display: inline-flex; width: 32px; height: 32px; align-items: center; justify-content: center; border-radius: 10px; background: #E0F2FE; color: #0369A1; font-weight: 800; font-size: 14px; margin-bottom: 12px; }
+    .faq { display: grid; gap: 14px; }
+    .faq details { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px 20px; }
+    .faq summary { font-weight: 600; font-size: 15.5px; cursor: pointer; }
+    .faq p { margin: 10px 0 0; color: #475569; font-size: 14.5px; }
+    .about-box { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .about-box h3 { margin: 0 0 8px; font-size: 18px; }
+    .about-box p { margin: 0 0 10px; color: #475569; font-size: 14.5px; }
+    footer { background: #0F172A; color: #94A3B8; padding: 40px 20px; font-size: 13.5px; }
+    .footer-inner { max-width: 1040px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+    footer a { color: #E2E8F0; margin-left: 18px; }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <span class="badge">Fluvio · iOS &amp; Android</span>
-    <h1>Mileage, Expenses &amp; Real Net Profit for Delivery Drivers</h1>
-    <p class="lead">Track every delivery mile for IRS tax deductions, log daily expenses and packages delivered, and export accountant-ready PDF &amp; CSV reports.</p>
-    <section class="grid">
-      <div class="card">
-        <h2>GPS Mileage &amp; IRS Taxes</h2>
-        <p>Automatic and manual mileage tracking with live Light &amp; Satellite maps and standard IRS deduction estimates.</p>
-      </div>
-      <div class="card">
-        <h2>Net Weekly Profit</h2>
-        <p>Calculate earnings by package, stop, or route, deduct gas and daily costs, and see what you actually keep.</p>
-      </div>
-      <div class="card">
-        <h2>Driver CV &amp; Fluvio Score</h2>
-        <p>Build your verified delivery profile and export a clean 1-page PDF resume anytime.</p>
-      </div>
-    </section>
-    <div class="links">
-      <a class="btn btn-primary" href="./privacy.html">Privacy Policy / Política de Privacidad</a>
-      <a class="btn btn-secondary" href="./support.html">Support / Soporte</a>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#top"><img src="./assets/logo-fluvio.png" alt="Fluvio Logo" /><span>Fluvio</span></a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#about">Company</a>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy</a>
+      </nav>
     </div>
-    <footer>
-      <span>&copy; 2026 Fluvio Tech LLC. All rights reserved.</span>
-      <span>Contact: <a href="mailto:support@fluviodrive.com">support@fluviodrive.com</a></span>
-    </footer>
-  </main>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="pill">Fluvio · Mobile App for iOS &amp; Android</span>
+        <h1>Know Your Real Net Profit &amp; IRS Tax Deduction Every Route</h1>
+        <p class="lead">Built by <strong>Fluvio Tech LLC</strong> for independent parcel delivery drivers. Track business mileage automatically, log packages and daily expenses, and export accountant-ready PDF &amp; CSV reports in one tap.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#features">Explore Features</a>
+          <a class="btn btn-secondary" href="./support.html">Contact Support</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="./assets/van-sin-millas.png" alt="Fluvio delivery van mileage tracking illustration" />
+        <div class="hero-caption">Automatic GPS mileage, daily net earnings, and verified Driver CV — designed for delivery pros.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="block">
+    <div class="section-head">
+      <h2>Everything an Independent Delivery Driver Needs</h2>
+      <p>Replace messy spreadsheets and notebooks with one fast, privacy-first mobile app built for daily delivery operations.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Automatic &amp; Manual GPS Mileage</h3>
+        <p>Track your full delivery workday from home to warehouse, on route, and back home—even with your screen locked—and estimate your IRS standard mileage deduction automatically.</p>
+      </div>
+      <div class="card">
+        <h3>Interactive Route Maps</h3>
+        <p>Inspect every recorded route on a clean mini-map card or expand full screen with Light and Satellite map modes.</p>
+      </div>
+      <div class="card">
+        <h3>Packages &amp; Flexible Pay Modes</h3>
+        <p>Log delivered packages, cancelled packages, and completed stops at the end of your route. Automatic gross earnings by package, by stop, or flat rate per route.</p>
+      </div>
+      <div class="card">
+        <h3>Daily Expenses &amp; Net Weekly Balance</h3>
+        <p>Record gas, food, tolls, maintenance, and other operating costs daily. See your real weekly take-home profit (Gross &minus; Expenses = Net) in a clear visual breakdown.</p>
+      </div>
+      <div class="card">
+        <h3>Tax-Ready Master PDF &amp; CSV Reports</h3>
+        <p>Export weekly, monthly, or annual summary PDFs and RFC-4180 CSV spreadsheets ready for your tax preparer or weekly settlement verification.</p>
+      </div>
+      <div class="card">
+        <h3>Driver Profile &amp; Fluvio Score</h3>
+        <p>Build your professional delivery resume (vehicle type, experience, platforms, and availability), earn your verified 0&ndash;100 Fluvio Score, and export a 1-page PDF CV.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="tinted">
+    <div class="block">
+      <div class="section-head">
+        <h2>How Fluvio Works</h2>
+        <p>Get set up in under 60 seconds and keep accurate tax and earnings records from your very first delivery shift.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3>Set Your Pay Rate &amp; Start Driving</h3>
+          <p>Choose whether you are paid per package, per stop, or per route, enable GPS tracking, and start your daily shift with a single tap.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3>Log Packages &amp; Daily Costs</h3>
+          <p>At your last stop, enter delivered and cancelled packages and record fuel or daily expenses in seconds to see your real take-home pay.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3>Export Reports &amp; Grow Your Profile</h3>
+          <p>Download clean PDF/CSV summaries anytime for tax filing, and export your 1-page Driver CV with your verified delivery reliability score.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="block">
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+      <p>Clear answers on privacy, tax deductions, and account control.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Is my home address shared or uploaded to the cloud?</summary>
+        <p>No. Your saved Home address ("Mi casa") stays strictly encrypted on your device and is never uploaded to our servers or included in shared PDF resumes.</p>
+      </details>
+      <details>
+        <summary>Can I log trips manually if I forget to turn on GPS?</summary>
+        <p>Yes. You can add manual mileage entries, notes, package counts, and expenses anytime and they are automatically included in your weekly totals and tax exports.</p>
+      </details>
+      <details>
+        <summary>Can I delete my account and all stored data?</summary>
+        <p>Yes. You can permanently delete your Fluvio account and all associated cloud and local records directly inside the app under Settings &rarr; Account &rarr; Delete Account.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="about" class="tinted">
+    <div class="block">
+      <div class="section-head">
+        <h2>About Fluvio Tech LLC</h2>
+        <p>Software crafted specifically for independent last-mile delivery professionals in the United States.</p>
+      </div>
+      <div class="about-box">
+        <div>
+          <h3>Our Mission</h3>
+          <p><strong>Fluvio Tech LLC</strong> builds practical mobile tools that give independent delivery drivers full clarity over their mileage deductions, operating costs, net weekly earnings, and verified delivery track record.</p>
+          <p>Fluvio is available in English and Spanish and is designed around strict driver privacy and transparent financial reporting.</p>
+        </div>
+        <div>
+          <h3>Company &amp; Contact</h3>
+          <p><strong>Legal Entity:</strong> Fluvio Tech LLC<br />
+             <strong>Website:</strong> https://fluviodrive.com<br />
+             <strong>Support Email:</strong> <a href="mailto:support@fluviodrive.com">support@fluviodrive.com</a></p>
+          <p><a href="./privacy.html">Read our Privacy Policy &rarr;</a><br />
+             <a href="./support.html">Visit Support Center &rarr;</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>&copy; 2026 Fluvio Tech LLC. All rights reserved.</div>
+      <div>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+        <a href="mailto:support@fluviodrive.com">support@fluviodrive.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
-
