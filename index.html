@@ -3,201 +3,2204 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Fluvio by Fluvio Tech LLC — Mileage, Expenses &amp; Net Profit Tracker for Delivery Drivers</title>
-  <meta name="description" content="Fluvio by Fluvio Tech LLC is the mobile app for independent delivery drivers to track mileage for IRS taxes, log daily expenses and packages, and export tax-ready PDF and CSV reports." />
+  <title>Fluvio by Fluvio Tech LLC — Mileage, Expenses &amp; Net Profit Tracker</title>
+  <meta name="description" content="Official website of Fluvio Tech LLC. Fluvio is the privacy-first iOS and Android app for independent parcel delivery drivers to track GPS mileage for IRS deductions, log expenses and packages, and export tax-ready PDF and CSV reports." />
+  <meta name="theme-color" content="#0E7EF6" />
+  <link rel="canonical" href="https://fluviodrive.com/" />
   <link rel="icon" type="image/png" href="./assets/logo-fluvio.png" />
+  <link rel="apple-touch-icon" href="./assets/logo-fluvio.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fluviodrive.com/" />
+  <meta property="og:title" content="Fluvio by Fluvio Tech LLC — Mileage, Expenses &amp; Net Profit Tracker" />
+  <meta property="og:description" content="Track every business mile, estimate IRS deductions, monitor real weekly net profit, and export tax-ready PDF &amp; CSV reports." />
+  <meta property="og:image" content="https://fluviodrive.com/assets/logo-fluvio.png" />
+
   <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; margin: 0; color: #0F172A; background: #FFFFFF; line-height: 1.6; }
-    a { color: #0284C7; text-decoration: none; }
-    header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid #E2E8F0; }
-    .nav { max-width: 1040px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: #0F172A; letter-spacing: -0.02em; }
-    .brand img { width: 34px; height: 34px; border-radius: 8px; }
-    .nav-links { display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; font-weight: 500; }
-    .nav-links a { color: #475569; }
-    .nav-links a:hover { color: #0E7EF6; }
-    .hero { background: linear-gradient(180deg, #F0F9FF 0%, #FFFFFF 100%); border-bottom: 1px solid #E2E8F0; }
-    .hero-inner { max-width: 1040px; margin: 0 auto; padding: 64px 20px 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: center; }
-    .pill { display: inline-block; background: #E0F2FE; color: #0369A1; font-weight: 700; font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 16px; }
-    h1 { font-size: 42px; line-height: 1.12; margin: 0 0 16px; letter-spacing: -0.025em; }
-    .lead { font-size: 18px; color: #475569; margin: 0 0 28px; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
-    .btn { display: inline-block; padding: 13px 22px; border-radius: 12px; font-weight: 600; font-size: 15px; }
-    .btn-primary { background: #0E7EF6; color: #FFFFFF; }
-    .btn-secondary { background: #FFFFFF; color: #0F172A; border: 1px solid #CBD5E1; }
-    .hero-art { text-align: center; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 24px; padding: 28px; box-shadow: 0 12px 32px rgba(15,23,42,0.06); }
-    .hero-art img { max-width: 100%; height: auto; }
-    .hero-caption { margin-top: 12px; font-size: 13px; color: #64748B; }
-    section.block { max-width: 1040px; margin: 0 auto; padding: 64px 20px; }
-    section.tinted { background: #F8FAFC; border-top: 1px solid #E2E8F0; border-bottom: 1px solid #E2E8F0; }
-    .section-head { max-width: 640px; margin-bottom: 36px; }
-    .section-head h2 { font-size: 30px; line-height: 1.2; margin: 0 0 10px; letter-spacing: -0.02em; }
-    .section-head p { font-size: 16px; color: #475569; margin: 0; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
-    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 24px; box-shadow: 0 2px 8px rgba(15,23,42,0.03); }
-    .card h3 { font-size: 17px; margin: 0 0 8px; color: #0F172A; }
-    .card p { font-size: 14.5px; color: #475569; margin: 0; }
-    .step-num { display: inline-flex; width: 32px; height: 32px; align-items: center; justify-content: center; border-radius: 10px; background: #E0F2FE; color: #0369A1; font-weight: 800; font-size: 14px; margin-bottom: 12px; }
-    .faq { display: grid; gap: 14px; }
-    .faq details { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px 20px; }
-    .faq summary { font-weight: 600; font-size: 15.5px; cursor: pointer; }
-    .faq p { margin: 10px 0 0; color: #475569; font-size: 14.5px; }
-    .about-box { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
-    .about-box h3 { margin: 0 0 8px; font-size: 18px; }
-    .about-box p { margin: 0 0 10px; color: #475569; font-size: 14.5px; }
-    footer { background: #0F172A; color: #94A3B8; padding: 40px 20px; font-size: 13.5px; }
-    .footer-inner { max-width: 1040px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
-    footer a { color: #E2E8F0; margin-left: 18px; }
+    :root {
+      --bg: #FFFFFF;
+      --bg-subtle: #F8FAFC;
+      --bg-muted: #F1F5F9;
+      --ink: #0F172A;
+      --ink-2: #334155;
+      --ink-muted: #64748B;
+      --ink-light: #94A3B8;
+      --border: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --blue: #0E7EF6;
+      --blue-deep: #0B5BF0;
+      --sky: #0284C7;
+      --sky-soft: #E0F2FE;
+      --emerald: #10B981;
+      --emerald-dark: #059669;
+      --emerald-soft: #ECFDF5;
+      --amber-soft: #FEF3C7;
+      --amber-dark: #B45309;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-xl: 28px;
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 30px -8px rgba(15, 23, 42, 0.08), 0 2px 8px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 24px 60px -15px rgba(15, 23, 42, 0.14), 0 10px 24px -10px rgba(14, 126, 246, 0.12);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+
+    html {
+      overflow-x: clip;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+
+    :focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Language fade transition */
+    [data-i18n], [data-i18n-html] {
+      transition: opacity 0.16s ease;
+    }
+    body.lang-switching [data-i18n],
+    body.lang-switching [data-i18n-html] {
+      opacity: 0.35;
+    }
+
+    /* ================= NAVBAR ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: saturate(180%) blur(16px);
+      -webkit-backdrop-filter: saturate(180%) blur(16px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+      transition: box-shadow 0.25s var(--ease), background 0.25s ease;
+    }
+    .site-header.scrolled {
+      background: rgba(255, 255, 255, 0.96);
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    .nav-bar {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 800;
+      font-size: 19px;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(14, 126, 246, 0.22);
+    }
+    .brand-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0;
+      margin-left: 2px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--bg-muted);
+      border: 1px solid var(--border);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-links a {
+      padding: 8px 12px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-2);
+      border-radius: 8px;
+      transition: color 0.18s ease, background 0.18s ease;
+    }
+    .nav-links a:hover {
+      color: var(--blue);
+      background: rgba(14, 126, 246, 0.06);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      padding: 3px;
+      background: var(--bg-muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s var(--ease), color 0.2s ease, box-shadow 0.2s ease;
+      line-height: 1.2;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: #FFFFFF;
+      color: var(--ink);
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.1);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: transform 0.2s var(--ease), background 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14);
+    }
+    .nav-cta:hover {
+      background: var(--blue);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(14, 126, 246, 0.26);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--ink);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: #FFFFFF;
+      padding: 14px 24px 20px;
+    }
+    .mobile-drawer.open { display: block; }
+    .mobile-drawer-links {
+      display: grid;
+      gap: 4px;
+      margin-bottom: 14px;
+    }
+    .mobile-drawer-links a {
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-weight: 500;
+      font-size: 15px;
+      color: var(--ink-2);
+    }
+    .mobile-drawer-links a:hover {
+      background: var(--bg-subtle);
+      color: var(--blue);
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 58px 0 68px;
+      background:
+        radial-gradient(900px 460px at 82% 8%, rgba(14, 126, 246, 0.10), transparent 65%),
+        radial-gradient(640px 400px at 14% 24%, rgba(16, 185, 129, 0.07), transparent 65%),
+        linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(15, 23, 42, 0.055) 1px, transparent 1px);
+      background-size: 26px 26px;
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, transparent 80%);
+      -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, transparent 80%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: 44px;
+      align-items: center;
+    }
+    .hero-grid > *,
+    .stage-grid > *,
+    .strip-grid > *,
+    .features-grid > *,
+    .steps-grid > *,
+    .privacy-shell > *,
+    .faq-layout > *,
+    .company-grid > * {
+      min-width: 0;
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px 6px 10px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-xs);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--sky);
+      margin-bottom: 20px;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(34px, 4.3vw, 54px);
+      line-height: 1.07;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+    .grad-text {
+      background: linear-gradient(135deg, #0E7EF6 0%, #0284C7 55%, #059669 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-lead {
+      margin: 0 0 26px;
+      font-size: 17.5px;
+      line-height: 1.62;
+      color: var(--ink-2);
+      max-width: 540px;
+    }
+    .hero-lead strong { color: var(--ink); font-weight: 700; }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease), background 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(180deg, #1686FF 0%, #0E7EF6 100%);
+      color: #FFFFFF;
+      border: 1px solid #0B6DD8;
+      box-shadow: 0 6px 18px rgba(14, 126, 246, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(14, 126, 246, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+    .btn-secondary {
+      background: #FFFFFF;
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-xs);
+    }
+    .btn-secondary:hover {
+      border-color: var(--ink-muted);
+      background: var(--bg-subtle);
+      transform: translateY(-1px);
+    }
+
+    .store-soon-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--bg-muted);
+      border: 1px solid var(--border);
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 4px;
+    }
+    .trust-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-2);
+      box-shadow: var(--shadow-xs);
+    }
+    .trust-badge svg { color: var(--blue); flex-shrink: 0; }
+    .trust-badge.emerald svg { color: var(--emerald-dark); }
+
+    /* ================= HERO PRODUCT SHOWCASE ================= */
+    .hero-showcase {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .showcase-stage {
+      position: relative;
+      border-radius: var(--radius-xl);
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.95) 0%, rgba(241, 245, 249, 0.9) 100%);
+      border: 1px solid rgba(203, 213, 225, 0.75);
+      box-shadow: var(--shadow-lg);
+      padding: 20px;
+      overflow: hidden;
+    }
+    .showcase-stage::after {
+      content: "";
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      right: -70px;
+      top: -70px;
+      border-radius: 999px;
+      background: radial-gradient(circle, rgba(14, 126, 246, 0.14), transparent 70%);
+      pointer-events: none;
+    }
+
+    .stage-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.24fr) minmax(0, 0.76fr);
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    /* iPhone UI Preview Card */
+    .phone-card {
+      width: 100%;
+      max-width: 100%;
+      background: #FFFFFF;
+      border-radius: 24px;
+      border: 6px solid #0F172A;
+      box-shadow: 0 18px 36px -12px rgba(15, 23, 42, 0.25);
+      padding: 12px 13px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .phone-notch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--ink);
+      padding: 0 4px 2px;
+    }
+    .phone-island {
+      width: 68px;
+      height: 16px;
+      border-radius: 999px;
+      background: #0F172A;
+    }
+
+    .phone-app-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .phone-app-brand {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .phone-app-brand img {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+    }
+    .live-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--sky-soft);
+      color: var(--sky);
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .live-chip img {
+      width: 14px;
+      height: 14px;
+    }
+
+    .metric-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 11px 12px;
+    }
+    .metric-box.highlight {
+      background: linear-gradient(135deg, #F0F9FF 0%, #FFFFFF 100%);
+      border-color: #BAE6FD;
+    }
+
+    .metric-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px 8px;
+      margin-bottom: 6px;
+    }
+    .metric-label {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .metric-big {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      line-height: 1.05;
+      white-space: nowrap;
+    }
+
+    .irs-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      border: 1px solid #A7F3D0;
+      color: var(--emerald-dark);
+      font-size: 10.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .leg-pills {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .leg-pill {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ink-2);
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 7px;
+    }
+
+    .net-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+    .net-margin-pill {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--emerald-dark);
+      background: var(--emerald-soft);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .net-formula {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+    .net-formula .net-val { color: var(--emerald-dark); }
+    .net-formula .exp-val { color: var(--ink-muted); font-weight: 600; }
+
+    .progress-track {
+      height: 7px;
+      border-radius: 999px;
+      background: #E2E8F0;
+      overflow: hidden;
+      display: flex;
+    }
+    .progress-net {
+      width: 83.6%;
+      background: linear-gradient(90deg, #10B981, #059669);
+      border-radius: 999px;
+    }
+
+    .score-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 11px;
+      border-radius: 13px;
+      background: #0F172A;
+      color: #FFFFFF;
+    }
+    .score-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .score-dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #34D399;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .score-title {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+    .score-sub {
+      font-size: 10.5px;
+      color: #94A3B8;
+    }
+    .score-cv-tag {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #E2E8F0;
+      white-space: nowrap;
+    }
+
+    /* Van artwork showcase column */
+    .van-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      background: linear-gradient(180deg, rgba(224, 242, 254, 0.55) 0%, rgba(255, 255, 255, 0.92) 100%);
+      border: 1px solid rgba(186, 230, 253, 0.85);
+      border-radius: 20px;
+      padding: 14px;
+    }
+    .van-top-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-2);
+      box-shadow: var(--shadow-xs);
+    }
+    .van-art-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 0;
+    }
+    .van-art-wrap img {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      filter: drop-shadow(0 12px 18px rgba(14, 126, 246, 0.14));
+    }
+    .van-mini-stats {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 8px;
+    }
+    .van-mini-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 10px;
+    }
+    .van-mini-card strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .van-mini-card span {
+      display: block;
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      line-height: 1.3;
+    }
+
+    /* ================= METRICS STRIP ================= */
+    .metrics-strip {
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+      padding: 26px 0;
+    }
+    .strip-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .strip-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+    }
+    .strip-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--sky-soft);
+      color: var(--blue);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .strip-icon.green {
+      background: var(--emerald-soft);
+      color: var(--emerald-dark);
+    }
+    .strip-item h3 {
+      margin: 0 0 2px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .strip-item p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* ================= SECTIONS ================= */
+    .section {
+      padding: 80px 0;
+    }
+    .section.tinted {
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 660px;
+      margin-bottom: 44px;
+    }
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+    .section-head h2 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 3.2vw, 36px);
+      line-height: 1.16;
+      font-weight: 800;
+      letter-spacing: -0.028em;
+      color: var(--ink);
+    }
+    .section-head p {
+      margin: 0;
+      font-size: 16.5px;
+      color: var(--ink-2);
+      line-height: 1.6;
+    }
+
+    /* ================= 6-CARD FEATURES GRID ================= */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .feature-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), border-color 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #BAE6FD;
+    }
+    .feature-icon-box {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      padding: 9px;
+      margin-bottom: 18px;
+    }
+    .feature-icon-box.blue { background: #F0F9FF; border-color: #BAE6FD; }
+    .feature-icon-box.emerald { background: #ECFDF5; border-color: #A7F3D0; }
+    .feature-icon-box.amber { background: #FFFBEB; border-color: #FDE68A; }
+    .feature-icon-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .feature-card h3 {
+      margin: 0 0 9px;
+      font-size: 17.5px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .feature-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.6;
+    }
+
+    /* ================= HOW IT WORKS ================= */
+    .steps-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .step-card {
+      position: relative;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+      box-shadow: var(--shadow-sm);
+    }
+    .step-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 34px;
+      padding: 0 12px;
+      border-radius: 999px;
+      background: var(--sky-soft);
+      color: var(--sky);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+    .step-icon-mini {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 5px;
+      display: grid;
+      place-items: center;
+    }
+    .step-card h3 {
+      margin: 0 0 9px;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+    .step-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.6;
+    }
+
+    /* ================= PRIVACY SPOTLIGHT ================= */
+    .privacy-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 32px;
+      align-items: center;
+      background: linear-gradient(135deg, #0F172A 0%, #172554 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-xl);
+      padding: 40px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+    .privacy-shell::before {
+      content: "";
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      right: -80px;
+      bottom: -120px;
+      border-radius: 999px;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.25), transparent 70%);
+      pointer-events: none;
+    }
+    .privacy-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #6EE7B7;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .privacy-shell h2 {
+      margin: 0 0 12px;
+      font-size: clamp(24px, 3vw, 32px);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+    }
+    .privacy-shell .privacy-desc {
+      margin: 0 0 22px;
+      color: #CBD5E1;
+      font-size: 15.5px;
+      line-height: 1.65;
+    }
+    .btn-ghost-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      color: #0F172A;
+      font-size: 14px;
+      font-weight: 700;
+      transition: transform 0.2s var(--ease), background 0.2s ease;
+    }
+    .btn-ghost-light:hover {
+      background: #E0F2FE;
+      transform: translateY(-1px);
+    }
+
+    .privacy-pillars {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 12px;
+    }
+    .privacy-pillar {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 15px 16px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .pillar-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.18);
+      color: #34D399;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .privacy-pillar strong {
+      display: block;
+      font-size: 14.5px;
+      margin-bottom: 2px;
+      color: #FFFFFF;
+    }
+    .privacy-pillar span {
+      display: block;
+      font-size: 13px;
+      color: #CBD5E1;
+      line-height: 1.5;
+    }
+
+    /* ================= FAQ ACCORDION ================= */
+    .faq-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+      gap: 44px;
+      align-items: start;
+    }
+    .faq-aside p {
+      margin: 0 0 18px;
+      color: var(--ink-2);
+      font-size: 15.5px;
+    }
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+    .faq-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-xs);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .faq-item[data-open="true"] {
+      border-color: #BAE6FD;
+      box-shadow: var(--shadow-sm);
+    }
+    .faq-trigger {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .faq-chevron {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--blue);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: transform 0.24s var(--ease), background 0.2s ease;
+    }
+    .faq-item[data-open="true"] .faq-chevron {
+      transform: rotate(180deg);
+      background: var(--sky-soft);
+    }
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.26s var(--ease);
+    }
+    .faq-item[data-open="true"] .faq-panel {
+      grid-template-rows: 1fr;
+    }
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+    .faq-panel-inner p {
+      margin: 0;
+      padding: 0 20px 18px;
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.65;
+    }
+    .faq-panel-inner a {
+      color: var(--blue);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* ================= COMPANY / ABOUT FLUVIO TECH LLC ================= */
+    .company-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+    .company-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+    .company-card h3 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .company-card p {
+      margin: 0 0 14px;
+      font-size: 15px;
+      color: var(--ink-2);
+      line-height: 1.65;
+    }
+    .company-card p:last-child { margin-bottom: 0; }
+
+    .entity-rows {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .entity-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 14px;
+    }
+    .entity-key {
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+    .entity-val {
+      color: var(--ink);
+      font-weight: 700;
+    }
+    .entity-val a {
+      color: var(--blue);
+    }
+    .entity-val a:hover { text-decoration: underline; }
+
+    .company-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .company-link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 14px;
+      border-radius: 11px;
+      background: #F0F9FF;
+      border: 1px solid #BAE6FD;
+      color: var(--sky);
+      font-size: 13.5px;
+      font-weight: 700;
+      transition: background 0.18s ease, transform 0.18s var(--ease);
+    }
+    .company-link-pill:hover {
+      background: #E0F2FE;
+      transform: translateY(-1px);
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: #0F172A;
+      color: #94A3B8;
+      padding: 52px 0 36px;
+      font-size: 14px;
+    }
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .footer-brand {
+      max-width: 340px;
+    }
+    .footer-brand-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #FFFFFF;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .footer-brand-row img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+    }
+    .footer-brand p {
+      margin: 0;
+      color: #94A3B8;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+
+    .footer-cols {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 44px;
+    }
+    .footer-col h4 {
+      margin: 0 0 12px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #E2E8F0;
+    }
+    .footer-col ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+    }
+    .footer-col a {
+      color: #94A3B8;
+      font-size: 13.5px;
+      transition: color 0.15s ease;
+    }
+    .footer-col a:hover { color: #FFFFFF; }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: #64748B;
+    }
+    .footer-bottom-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .footer-bottom-links a {
+      color: #CBD5E1;
+    }
+    .footer-bottom-links a:hover { color: #FFFFFF; }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1020px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .hero-lead { max-width: none; }
+      .strip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .features-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .steps-grid { grid-template-columns: 1fr; }
+      .privacy-shell { grid-template-columns: 1fr; padding: 30px; }
+      .faq-layout { grid-template-columns: 1fr; gap: 24px; }
+      .company-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 820px) {
+      .nav-links, .nav-cta, .brand-tag { display: none; }
+      .menu-toggle { display: inline-flex; }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 0 18px; }
+      .hero { padding: 38px 0 46px; }
+      .section { padding: 56px 0; }
+      .showcase-stage { padding: 14px; border-radius: 22px; }
+      .stage-grid { grid-template-columns: 1fr; }
+      .strip-grid { grid-template-columns: 1fr; }
+      .features-grid { grid-template-columns: 1fr; }
+      .privacy-shell { padding: 24px 20px; }
+      .company-card { padding: 24px 20px; }
+      .footer-cols { gap: 28px; }
+      .score-title { white-space: normal; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <div class="nav">
-      <a class="brand" href="#top"><img src="./assets/logo-fluvio.png" alt="Fluvio Logo" /><span>Fluvio</span></a>
-      <nav class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#faq">FAQ</a>
-        <a href="#about">Company</a>
-        <a href="./support.html">Support</a>
-        <a href="./privacy.html">Privacy</a>
+  <!-- ================= NAVBAR ================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#top" aria-label="Fluvio Home">
+        <img src="./assets/logo-fluvio.png" alt="Fluvio app icon" width="36" height="36" />
+        <span>Fluvio</span>
+        <span class="brand-tag">Fluvio Tech LLC</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#how-it-works" data-i18n="nav.how">How It Works</a>
+        <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+        <a href="#company" data-i18n="nav.company">Company</a>
+        <a href="./support.html" data-i18n="nav.support">Support</a>
       </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <a class="nav-cta" href="./support.html" data-i18n="nav.cta">Get Support</a>
+        <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#how-it-works" data-i18n="nav.how">How It Works</a>
+        <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#company" data-i18n="nav.company">Company</a>
+        <a href="./support.html" data-i18n="nav.support">Support</a>
+        <a href="./privacy.html" data-i18n="nav.privacyPolicy">Privacy Policy</a>
+      </div>
+      <a class="btn btn-primary" style="width: 100%;" href="./support.html" data-i18n="nav.cta">Get Support</a>
     </div>
   </header>
 
-  <section id="top" class="hero">
-    <div class="hero-inner">
-      <div>
-        <span class="pill">Fluvio · Mobile App for iOS &amp; Android</span>
-        <h1>Know Your Real Net Profit &amp; IRS Tax Deduction Every Route</h1>
-        <p class="lead">Built by <strong>Fluvio Tech LLC</strong> for independent parcel delivery drivers. Track business mileage automatically, log packages and daily expenses, and export accountant-ready PDF &amp; CSV reports in one tap.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#features">Explore Features</a>
-          <a class="btn btn-secondary" href="./support.html">Contact Support</a>
-        </div>
-      </div>
-      <div class="hero-art">
-        <img src="./assets/van-sin-millas.png" alt="Fluvio delivery van mileage tracking illustration" />
-        <div class="hero-caption">Automatic GPS mileage, daily net earnings, and verified Driver CV — designed for delivery pros.</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="features" class="block">
-    <div class="section-head">
-      <h2>Everything an Independent Delivery Driver Needs</h2>
-      <p>Replace messy spreadsheets and notebooks with one fast, privacy-first mobile app built for daily delivery operations.</p>
-    </div>
-    <div class="grid-3">
-      <div class="card">
-        <h3>Automatic &amp; Manual GPS Mileage</h3>
-        <p>Track your full delivery workday from home to warehouse, on route, and back home—even with your screen locked—and estimate your IRS standard mileage deduction automatically.</p>
-      </div>
-      <div class="card">
-        <h3>Interactive Route Maps</h3>
-        <p>Inspect every recorded route on a clean mini-map card or expand full screen with Light and Satellite map modes.</p>
-      </div>
-      <div class="card">
-        <h3>Packages &amp; Flexible Pay Modes</h3>
-        <p>Log delivered packages, cancelled packages, and completed stops at the end of your route. Automatic gross earnings by package, by stop, or flat rate per route.</p>
-      </div>
-      <div class="card">
-        <h3>Daily Expenses &amp; Net Weekly Balance</h3>
-        <p>Record gas, food, tolls, maintenance, and other operating costs daily. See your real weekly take-home profit (Gross &minus; Expenses = Net) in a clear visual breakdown.</p>
-      </div>
-      <div class="card">
-        <h3>Tax-Ready Master PDF &amp; CSV Reports</h3>
-        <p>Export weekly, monthly, or annual summary PDFs and RFC-4180 CSV spreadsheets ready for your tax preparer or weekly settlement verification.</p>
-      </div>
-      <div class="card">
-        <h3>Driver Profile &amp; Fluvio Score</h3>
-        <p>Build your professional delivery resume (vehicle type, experience, platforms, and availability), earn your verified 0&ndash;100 Fluvio Score, and export a 1-page PDF CV.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="how-it-works" class="tinted">
-    <div class="block">
-      <div class="section-head">
-        <h2>How Fluvio Works</h2>
-        <p>Get set up in under 60 seconds and keep accurate tax and earnings records from your very first delivery shift.</p>
-      </div>
-      <div class="grid-3">
-        <div class="card">
-          <div class="step-num">1</div>
-          <h3>Set Your Pay Rate &amp; Start Driving</h3>
-          <p>Choose whether you are paid per package, per stop, or per route, enable GPS tracking, and start your daily shift with a single tap.</p>
-        </div>
-        <div class="card">
-          <div class="step-num">2</div>
-          <h3>Log Packages &amp; Daily Costs</h3>
-          <p>At your last stop, enter delivered and cancelled packages and record fuel or daily expenses in seconds to see your real take-home pay.</p>
-        </div>
-        <div class="card">
-          <div class="step-num">3</div>
-          <h3>Export Reports &amp; Grow Your Profile</h3>
-          <p>Download clean PDF/CSV summaries anytime for tax filing, and export your 1-page Driver CV with your verified delivery reliability score.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" class="block">
-    <div class="section-head">
-      <h2>Frequently Asked Questions</h2>
-      <p>Clear answers on privacy, tax deductions, and account control.</p>
-    </div>
-    <div class="faq">
-      <details>
-        <summary>Is my home address shared or uploaded to the cloud?</summary>
-        <p>No. Your saved Home address ("Mi casa") stays strictly encrypted on your device and is never uploaded to our servers or included in shared PDF resumes.</p>
-      </details>
-      <details>
-        <summary>Can I log trips manually if I forget to turn on GPS?</summary>
-        <p>Yes. You can add manual mileage entries, notes, package counts, and expenses anytime and they are automatically included in your weekly totals and tax exports.</p>
-      </details>
-      <details>
-        <summary>Can I delete my account and all stored data?</summary>
-        <p>Yes. You can permanently delete your Fluvio account and all associated cloud and local records directly inside the app under Settings &rarr; Account &rarr; Delete Account.</p>
-      </details>
-    </div>
-  </section>
-
-  <section id="about" class="tinted">
-    <div class="block">
-      <div class="section-head">
-        <h2>About Fluvio Tech LLC</h2>
-        <p>Software crafted specifically for independent last-mile delivery professionals in the United States.</p>
-      </div>
-      <div class="about-box">
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
         <div>
-          <h3>Our Mission</h3>
-          <p><strong>Fluvio Tech LLC</strong> builds practical mobile tools that give independent delivery drivers full clarity over their mileage deductions, operating costs, net weekly earnings, and verified delivery track record.</p>
-          <p>Fluvio is available in English and Spanish and is designed around strict driver privacy and transparent financial reporting.</p>
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Fluvio Tech LLC · iOS &amp; Android</span>
+          </div>
+
+          <h1 data-i18n-html="hero.title">
+            Track Every Delivery Mile.<br />
+            <span class="grad-text">Know Your Real Net Profit.</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n-html="hero.lead">
+            Built by <strong>Fluvio Tech LLC</strong> for independent parcel delivery drivers. Automatically track business mileage for IRS taxes, log packages and daily expenses, and export tax-ready PDF &amp; CSV reports in one tap.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#features">
+              <span data-i18n="hero.ctaPrimary">Explore Features</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="./support.html" data-i18n="hero.ctaSecondary">Contact Support</a>
+            <span class="store-soon-note" data-i18n="hero.soon">App Store &amp; Google Play · Releasing Soon</span>
+          </div>
+
+          <div class="trust-row">
+            <span class="trust-badge">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              <span data-i18n="hero.badge1">iOS &amp; Android</span>
+            </span>
+            <span class="trust-badge emerald">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span data-i18n="hero.badge2">IRS-Ready Reports</span>
+            </span>
+            <span class="trust-badge emerald">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              <span data-i18n="hero.badge3">Privacy-First</span>
+            </span>
+          </div>
         </div>
-        <div>
-          <h3>Company &amp; Contact</h3>
-          <p><strong>Legal Entity:</strong> Fluvio Tech LLC<br />
-             <strong>Website:</strong> https://fluviodrive.com<br />
-             <strong>Support Email:</strong> <a href="mailto:support@fluviodrive.com">support@fluviodrive.com</a></p>
-          <p><a href="./privacy.html">Read our Privacy Policy &rarr;</a><br />
-             <a href="./support.html">Visit Support Center &rarr;</a></p>
+
+        <!-- Product Preview + Van Illustration Stage -->
+        <div class="hero-showcase">
+          <div class="showcase-stage">
+            <div class="stage-grid">
+              <!-- iPhone Product Preview -->
+              <div class="phone-card" aria-label="Fluvio mobile app interface preview">
+                <div class="phone-notch-row">
+                  <span class="tabular">9:41</span>
+                  <span class="phone-island" aria-hidden="true"></span>
+                  <span>5G</span>
+                </div>
+
+                <div class="phone-app-head">
+                  <div class="phone-app-brand">
+                    <img src="./assets/logo-fluvio.png" alt="" width="22" height="22" />
+                    <span>Fluvio</span>
+                  </div>
+                  <span class="live-chip">
+                    <img src="./assets/kit/icono-ruta-activa.png" alt="" width="14" height="14" />
+                    <span data-i18n="preview.active">On Route</span>
+                  </span>
+                </div>
+
+                <!-- Today's Miles & IRS Deduction -->
+                <div class="metric-box highlight">
+                  <div class="metric-top">
+                    <span class="metric-label" data-i18n="preview.todayLabel">Today's Miles</span>
+                  </div>
+                  <div class="metric-top" style="margin-bottom: 4px; align-items: center;">
+                    <span class="metric-big tabular">86.4 mi</span>
+                    <span class="irs-badge tabular" data-i18n="preview.irs">$60.48 IRS Deduction</span>
+                  </div>
+                  <div class="leg-pills">
+                    <span class="leg-pill" data-i18n="preview.leg1">Warehouse</span>
+                    <span class="leg-pill" data-i18n="preview.leg2">Deliveries</span>
+                    <span class="leg-pill" data-i18n="preview.leg3">Return</span>
+                  </div>
+                </div>
+
+                <!-- Weekly Net Profit -->
+                <div class="metric-box">
+                  <div class="net-head">
+                    <span class="metric-label" data-i18n="preview.weeklyLabel">Weekly Net Balance</span>
+                    <span class="net-margin-pill tabular" data-i18n="preview.margin">83.6% Net</span>
+                  </div>
+                  <div class="net-formula tabular" data-i18n-html="preview.formula">
+                    $870.00 Gross &minus; <span class="exp-val">$142.50 Expenses</span> = <span class="net-val">$727.50 Net (83.6%)</span>
+                  </div>
+                  <div class="progress-track" aria-hidden="true">
+                    <div class="progress-net"></div>
+                  </div>
+                </div>
+
+                <!-- Driver Fluvio Score -->
+                <div class="score-strip">
+                  <div class="score-left">
+                    <div class="score-dot" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <div>
+                      <div class="score-title tabular" data-i18n="preview.score">98/100 Fluvio Score</div>
+                      <div class="score-sub" data-i18n="preview.scoreSub">Verified Driver Profile</div>
+                    </div>
+                  </div>
+                  <span class="score-cv-tag" data-i18n="preview.cv">PDF CV</span>
+                </div>
+              </div>
+
+              <!-- Sprinter Van Artwork Column -->
+              <div class="van-panel">
+                <span class="van-top-tag" data-i18n="preview.vanTag">Last-Mile Ready</span>
+                <div class="van-art-wrap">
+                  <img src="./assets/van-sin-millas.png" alt="Fluvio delivery van GPS mileage illustration" width="240" height="146" />
+                </div>
+                <div class="van-mini-stats">
+                  <div class="van-mini-card">
+                    <strong class="tabular" data-i18n="preview.stat1Val">AES-256</strong>
+                    <span data-i18n="preview.stat1Lbl">Home stays on phone</span>
+                  </div>
+                  <div class="van-mini-card">
+                    <strong class="tabular" data-i18n="preview.stat2Val">PDF / CSV</strong>
+                    <span data-i18n="preview.stat2Lbl">1-tap tax exports</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer>
-    <div class="footer-inner">
-      <div>&copy; 2026 Fluvio Tech LLC. All rights reserved.</div>
-      <div>
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./support.html">Support</a>
-        <a href="mailto:support@fluviodrive.com">support@fluviodrive.com</a>
+    <!-- ================= KEY METRICS / VALUE STRIP ================= -->
+    <section class="metrics-strip" aria-label="Core platform highlights">
+      <div class="container strip-grid">
+        <div class="strip-item">
+          <div class="strip-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          </div>
+          <div>
+            <h3 data-i18n="strip.1.title">Automatic GPS Mileage</h3>
+            <p data-i18n="strip.1.desc">Hands-free background tracking from warehouse to final stop and home.</p>
+          </div>
+        </div>
+
+        <div class="strip-item">
+          <div class="strip-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+          </div>
+          <div>
+            <h3 data-i18n="strip.2.title">3 Flexible Pay Modes</h3>
+            <p data-i18n="strip.2.desc">Auto-calculate earnings per package, per stop, or flat rate per route.</p>
+          </div>
+        </div>
+
+        <div class="strip-item">
+          <div class="strip-icon green" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
+          </div>
+          <div>
+            <h3 data-i18n="strip.3.title">1-Tap Tax PDF &amp; CSV</h3>
+            <p data-i18n="strip.3.desc">Clean accountant-ready summaries and RFC-4180 spreadsheets anytime.</p>
+          </div>
+        </div>
+
+        <div class="strip-item">
+          <div class="strip-icon green" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <div>
+            <h3 data-i18n="strip.4.title">Privacy-First Home Shield</h3>
+            <p data-i18n="strip.4.desc">Your Home address and GPS points stay encrypted only on your phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES GRID (6 CARDS WITH REAL KIT ICONS) ================= -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="features.eyebrow">Driver Toolkit</span>
+          <h2 data-i18n="features.title">Everything an Independent Delivery Driver Needs</h2>
+          <p data-i18n="features.sub">Replace messy notebooks and spreadsheets with one focused mobile workspace built for daily parcel routes, IRS deductions, and real weekly net earnings.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon-box blue">
+              <img src="./assets/kit/icono-hoy-conducir.png" alt="GPS mileage icon" width="40" height="40" />
+            </div>
+            <h3 data-i18n="features.1.title">Automatic &amp; Manual GPS Mileage</h3>
+            <p data-i18n="features.1.desc">Track your entire delivery shift—from home to warehouse, on route, and back—even with your screen locked, or add manual trip entries anytime.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-box emerald">
+              <img src="./assets/kit/icono-deduccion-irs.png" alt="IRS deduction icon" width="40" height="40" />
+            </div>
+            <h3 data-i18n="features.2.title">IRS Tax Deduction Tracker</h3>
+            <p data-i18n="features.2.desc">View live estimated IRS standard mileage deductions per shift and period, backed by single-trip PDF receipts with interactive Light &amp; Satellite route maps.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-box blue">
+              <img src="./assets/kit/icono-historial-registros.png" alt="History and reports icon" width="40" height="40" />
+            </div>
+            <h3 data-i18n="features.3.title">Daily Expenses &amp; Weekly Net Profit</h3>
+            <p data-i18n="features.3.desc">Log gas, tolls, maintenance, and meals daily. See your true weekly take-home profit (Gross &minus; Expenses = Net) and export Master PDF or CSV reports.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-box blue">
+              <img src="./assets/kit/icono-completado.png" alt="Delivered packages icon" width="40" height="40" />
+            </div>
+            <h3 data-i18n="features.4.title">Packages Delivered &amp; Flexible Pay Modes</h3>
+            <p data-i18n="features.4.desc">Record delivered packages, cancelled packages, and completed stops at shift end. Gross earnings calculate automatically per package, per stop, or flat rate.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-box emerald">
+              <img src="./assets/kit/icono-perfil-conductor.png" alt="Verified driver profile icon" width="40" height="40" />
+            </div>
+            <h3 data-i18n="features.5.title">Verified Driver Resume &amp; Fluvio Score</h3>
+            <p data-i18n="features.5.desc">Build your delivery resume with vehicle type, experience, platforms, and availability, earn your verified 0&ndash;100 Fluvio Score, and export a 1-page PDF CV.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-box amber">
+              <img src="./assets/kit/icono-ubicacion-siempre.png" alt="Privacy shield location icon" width="40" height="40" />
+            </div>
+            <h3 data-i18n="features.6.title">Strict Home Privacy &amp; Account Control</h3>
+            <p data-i18n="features.6.desc">Your saved Home (&ldquo;Mi casa&rdquo;) address and raw GPS points stay AES-256 encrypted locally on your device—never uploaded to servers or exposed on shared resumes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section id="how-it-works" class="section tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="how.eyebrow">Simple 3-Step Flow</span>
+          <h2 data-i18n="how.title">How Fluvio Works on Every Shift</h2>
+          <p data-i18n="how.sub">Set up your vehicle and pay rate in under 60 seconds, then stay focused on the road while Fluvio handles the math.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-header">
+              <span class="step-num" data-i18n="how.1.step">STEP 01</span>
+              <div class="step-icon-mini">
+                <img src="./assets/kit/icono-ruta-activa.png" alt="" width="24" height="24" />
+              </div>
+            </div>
+            <h3 data-i18n="how.1.title">Set Your Pay Rate &amp; Start Driving</h3>
+            <p data-i18n="how.1.desc">Select per-package, per-stop, or flat route compensation, optionally set your automatic shift schedule, and tap Start Trip to record accurate GPS miles.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-header">
+              <span class="step-num" data-i18n="how.2.step">STEP 02</span>
+              <div class="step-icon-mini">
+                <img src="./assets/kit/icono-completado.png" alt="" width="24" height="24" />
+              </div>
+            </div>
+            <h3 data-i18n="how.2.title">Log Packages &amp; Daily Costs</h3>
+            <p data-i18n="how.2.desc">At your final stop, enter delivered and cancelled packages alongside fuel, tolls, or operating expenses to see your real take-home pay immediately.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-header">
+              <span class="step-num" data-i18n="how.3.step">STEP 03</span>
+              <div class="step-icon-mini">
+                <img src="./assets/kit/icono-deduccion-irs.png" alt="" width="24" height="24" />
+              </div>
+            </div>
+            <h3 data-i18n="how.3.title">Export Tax Reports &amp; Driver CV</h3>
+            <p data-i18n="how.3.desc">Download weekly, monthly, or annual Master PDF &amp; CSV exports for tax prep, and generate your 1-page Driver CV featuring your verified Fluvio Score.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRIVACY SPOTLIGHT ================= -->
+    <section id="privacy" class="section">
+      <div class="container">
+        <div class="privacy-shell">
+          <div>
+            <span class="privacy-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span data-i18n="privacy.eyebrow">Privacy-First Architecture</span>
+            </span>
+            <h2 data-i18n="privacy.title">Your Home Address Never Leaves Your Phone</h2>
+            <p class="privacy-desc" data-i18n="privacy.desc">Fluvio separates sensitive location geometry from your cloud backup. Your Home address and GPS route coordinates are encrypted locally with AES-256 using your device&rsquo;s hardware-backed Keychain or Keystore—never uploaded to our servers.</p>
+            <a class="btn-ghost-light" href="./privacy.html">
+              <span data-i18n="privacy.cta">Read Full Privacy Policy</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="privacy-pillars">
+            <div class="privacy-pillar">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <div>
+                <strong data-i18n="privacy.p1.title">AES-256 On-Device Storage</strong>
+                <span data-i18n="privacy.p1.desc">Only per-leg mile totals, packages, and expenses sync to your encrypted cloud backup—never raw coordinates or Home addresses.</span>
+              </div>
+            </div>
+
+            <div class="privacy-pillar">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+              </div>
+              <div>
+                <strong data-i18n="privacy.p2.title">No Ads, No Data Brokers</strong>
+                <span data-i18n="privacy.p2.desc">Zero third-party advertising SDKs, zero cross-app tracking, and zero selling of driver mileage or earnings records.</span>
+              </div>
+            </div>
+
+            <div class="privacy-pillar">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/></svg>
+              </div>
+              <div>
+                <strong data-i18n="privacy.p3.title">Instant In-App Account Deletion</strong>
+                <span data-i18n="privacy.p3.desc">Permanently wipe local device storage or delete your entire account and cloud backup inside Settings anytime.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ACCORDION ================= -->
+    <section id="faq" class="section tinted">
+      <div class="container faq-layout">
+        <div class="faq-aside">
+          <span class="section-eyebrow" data-i18n="faq.eyebrow">Common Questions</span>
+          <h2 style="margin: 0 0 12px; font-size: clamp(26px, 3vw, 34px); line-height: 1.18; font-weight: 800; letter-spacing: -0.028em;" data-i18n="faq.title">Frequently Asked Questions</h2>
+          <p data-i18n="faq.sub">Transparent answers about driver privacy, manual trip logging, IRS tax exports, and full account control.</p>
+          <a class="btn btn-secondary" href="./support.html" data-i18n="faq.moreBtn">Visit Full Support Center</a>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item" data-open="true">
+            <button class="faq-trigger" type="button" aria-expanded="true">
+              <span data-i18n="faq.1.q">Is my home address or GPS route shared or uploaded to the cloud?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p data-i18n="faq.1.a">No. Your saved Home (&ldquo;Mi casa&rdquo;) address and raw GPS coordinates are stored encrypted with AES-256 exclusively on your phone. Only aggregated mile totals per leg, package counts, expenses, and resume info are backed up to your private account—never your home address or route points, and never on exported Driver CVs.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span data-i18n="faq.2.q">Can I log trips manually if I forget to turn on GPS?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p data-i18n="faq.2.a">Yes. You can record manual trips, miles, notes, delivered and cancelled package counts, stops, and daily expenses anytime. All manual entries automatically update your weekly net profit balance and appear in your PDF and CSV exports.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span data-i18n="faq.3.q">How do IRS tax deduction estimates and PDF/CSV exports work?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p data-i18n="faq.3.a">Fluvio calculates an estimated deduction using the IRS standard mileage rate for every work mile logged. In History, select any week, month, year, or custom date range to export a clean Master PDF report or an RFC-4180 CSV spreadsheet for your tax preparer. (Estimates are informational; consult your tax advisor for filing.)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span data-i18n="faq.4.q">Can I permanently delete my account and all stored data?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p data-i18n-html="faq.4.a">Yes. Inside the Fluvio app, open <strong>Settings &rarr; Account &rarr; Delete Account</strong> to permanently erase your profile, cloud backup, and local device records. If you no longer have the app installed, email <a href="mailto:support@fluviodrive.com">support@fluviodrive.com</a> from your registered email address.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT FLUVIO TECH LLC (CORPORATE IDENTITY) ================= -->
+    <section id="company" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="company.eyebrow">Corporate Identity</span>
+          <h2 data-i18n="company.title">About Fluvio Tech LLC</h2>
+          <p data-i18n="company.sub">Independent mobility and financial clarity software engineered for last-mile delivery professionals in the United States.</p>
+        </div>
+
+        <div class="company-grid">
+          <div class="company-card">
+            <h3 data-i18n="company.missionTitle">Our Mission &amp; Product Standards</h3>
+            <p data-i18n-html="company.missionP1"><strong>Fluvio Tech LLC</strong> develops reliable, distraction-free mobile software that empowers independent parcel delivery drivers to accurately document IRS business mileage, control operating expenses, and understand their true net take-home earnings.</p>
+            <p data-i18n="company.missionP2">Available natively in English and Spanish for iOS and Android, Fluvio is built on transparent financial math, hardware-backed local encryption, and direct customer support.</p>
+          </div>
+
+          <div class="company-card">
+            <h3 data-i18n="company.infoTitle">Official Company &amp; Support Details</h3>
+            <div class="entity-rows">
+              <div class="entity-row">
+                <span class="entity-key" data-i18n="company.kEntity">Legal Entity</span>
+                <span class="entity-val">Fluvio Tech LLC</span>
+              </div>
+              <div class="entity-row">
+                <span class="entity-key" data-i18n="company.kProduct">Mobile Product</span>
+                <span class="entity-val" data-i18n="company.vProduct">Fluvio (iOS &amp; Android)</span>
+              </div>
+              <div class="entity-row">
+                <span class="entity-key" data-i18n="company.kDomain">Official Website</span>
+                <span class="entity-val"><a href="https://fluviodrive.com">https://fluviodrive.com</a></span>
+              </div>
+              <div class="entity-row">
+                <span class="entity-key" data-i18n="company.kEmail">Support Email</span>
+                <span class="entity-val"><a href="mailto:support@fluviodrive.com">support@fluviodrive.com</a></span>
+              </div>
+            </div>
+
+            <div class="company-links">
+              <a class="company-link-pill" href="./privacy.html">
+                <span data-i18n="company.linkPrivacy">Privacy Policy</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a class="company-link-pill" href="./support.html">
+                <span data-i18n="company.linkSupport">Support Center</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-row">
+            <img src="./assets/logo-fluvio.png" alt="Fluvio Logo" width="34" height="34" />
+            <span>Fluvio</span>
+          </div>
+          <p data-i18n="footer.desc">Mileage, expense, net profit, and verified driver resume platform built by Fluvio Tech LLC for independent delivery pros.</p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4 data-i18n="footer.colProduct">Product</h4>
+            <ul>
+              <li><a href="#features" data-i18n="nav.features">Features</a></li>
+              <li><a href="#how-it-works" data-i18n="nav.how">How It Works</a></li>
+              <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+              <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 data-i18n="footer.colCompany">Company &amp; Legal</h4>
+            <ul>
+              <li><a href="#company" data-i18n="company.title">About Fluvio Tech LLC</a></li>
+              <li><a href="./privacy.html" data-i18n="nav.privacyPolicy">Privacy Policy</a></li>
+              <li><a href="./support.html" data-i18n="nav.support">Support</a></li>
+              <li><a href="mailto:support@fluviodrive.com">support@fluviodrive.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div data-i18n="footer.copy">&copy; 2026 Fluvio Tech LLC. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="./privacy.html" data-i18n="nav.privacyPolicy">Privacy Policy</a>
+          <a href="./support.html" data-i18n="nav.support">Support</a>
+          <a href="mailto:support@fluviodrive.com">support@fluviodrive.com</a>
+        </div>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var COPY = {
+        en: {
+          _title: "Fluvio by Fluvio Tech LLC — Mileage, Expenses & Net Profit Tracker",
+          "nav.features": "Features",
+          "nav.how": "How It Works",
+          "nav.privacy": "Privacy",
+          "nav.faq": "FAQ",
+          "nav.company": "Company",
+          "nav.support": "Support",
+          "nav.privacyPolicy": "Privacy Policy",
+          "nav.cta": "Get Support",
+          "hero.eyebrow": "Fluvio Tech LLC · iOS & Android",
+          "hero.title": "Track Every Delivery Mile.<br /><span class=\"grad-text\">Know Your Real Net Profit.</span>",
+          "hero.lead": "Built by <strong>Fluvio Tech LLC</strong> for independent parcel delivery drivers. Automatically track business mileage for IRS taxes, log packages and daily expenses, and export tax-ready PDF &amp; CSV reports in one tap.",
+          "hero.ctaPrimary": "Explore Features",
+          "hero.ctaSecondary": "Contact Support",
+          "hero.soon": "App Store & Google Play · Releasing Soon",
+          "hero.badge1": "iOS & Android",
+          "hero.badge2": "IRS-Ready Reports",
+          "hero.badge3": "Privacy-First",
+          "preview.active": "On Route",
+          "preview.todayLabel": "Today's Miles",
+          "preview.irs": "$60.48 IRS Deduction",
+          "preview.leg1": "Warehouse",
+          "preview.leg2": "Deliveries",
+          "preview.leg3": "Return",
+          "preview.weeklyLabel": "Weekly Net Balance",
+          "preview.margin": "83.6% Net",
+          "preview.formula": "$870.00 Gross &minus; <span class=\"exp-val\">$142.50 Expenses</span> = <span class=\"net-val\">$727.50 Net (83.6%)</span>",
+          "preview.score": "98/100 Fluvio Score",
+          "preview.scoreSub": "Verified Driver Profile",
+          "preview.cv": "PDF CV",
+          "preview.vanTag": "Last-Mile Ready",
+          "preview.stat1Val": "AES-256",
+          "preview.stat1Lbl": "Home stays on phone",
+          "preview.stat2Val": "PDF / CSV",
+          "preview.stat2Lbl": "1-tap tax exports",
+          "strip.1.title": "Automatic GPS Mileage",
+          "strip.1.desc": "Hands-free background tracking from warehouse to final stop and home.",
+          "strip.2.title": "3 Flexible Pay Modes",
+          "strip.2.desc": "Auto-calculate earnings per package, per stop, or flat rate per route.",
+          "strip.3.title": "1-Tap Tax PDF & CSV",
+          "strip.3.desc": "Clean accountant-ready summaries and RFC-4180 spreadsheets anytime.",
+          "strip.4.title": "Privacy-First Home Shield",
+          "strip.4.desc": "Your Home address and GPS points stay encrypted only on your phone.",
+          "features.eyebrow": "Driver Toolkit",
+          "features.title": "Everything an Independent Delivery Driver Needs",
+          "features.sub": "Replace messy notebooks and spreadsheets with one focused mobile workspace built for daily parcel routes, IRS deductions, and real weekly net earnings.",
+          "features.1.title": "Automatic & Manual GPS Mileage",
+          "features.1.desc": "Track your entire delivery shift—from home to warehouse, on route, and back—even with your screen locked, or add manual trip entries anytime.",
+          "features.2.title": "IRS Tax Deduction Tracker",
+          "features.2.desc": "View live estimated IRS standard mileage deductions per shift and period, backed by single-trip PDF receipts with interactive Light & Satellite route maps.",
+          "features.3.title": "Daily Expenses & Weekly Net Profit",
+          "features.3.desc": "Log gas, tolls, maintenance, and meals daily. See your true weekly take-home profit (Gross − Expenses = Net) and export Master PDF or CSV reports.",
+          "features.4.title": "Packages Delivered & Flexible Pay Modes",
+          "features.4.desc": "Record delivered packages, cancelled packages, and completed stops at shift end. Gross earnings calculate automatically per package, per stop, or flat rate.",
+          "features.5.title": "Verified Driver Resume & Fluvio Score",
+          "features.5.desc": "Build your delivery resume with vehicle type, experience, platforms, and availability, earn your verified 0–100 Fluvio Score, and export a 1-page PDF CV.",
+          "features.6.title": "Strict Home Privacy & Account Control",
+          "features.6.desc": "Your saved Home (“Mi casa”) address and raw GPS points stay AES-256 encrypted locally on your device—never uploaded to servers or exposed on shared resumes.",
+          "how.eyebrow": "Simple 3-Step Flow",
+          "how.title": "How Fluvio Works on Every Shift",
+          "how.sub": "Set up your vehicle and pay rate in under 60 seconds, then stay focused on the road while Fluvio handles the math.",
+          "how.1.step": "STEP 01",
+          "how.1.title": "Set Your Pay Rate & Start Driving",
+          "how.1.desc": "Select per-package, per-stop, or flat route compensation, optionally set your automatic shift schedule, and tap Start Trip to record accurate GPS miles.",
+          "how.2.step": "STEP 02",
+          "how.2.title": "Log Packages & Daily Costs",
+          "how.2.desc": "At your final stop, enter delivered and cancelled packages alongside fuel, tolls, or operating expenses to see your real take-home pay immediately.",
+          "how.3.step": "STEP 03",
+          "how.3.title": "Export Tax Reports & Driver CV",
+          "how.3.desc": "Download weekly, monthly, or annual Master PDF & CSV exports for tax prep, and generate your 1-page Driver CV featuring your verified Fluvio Score.",
+          "privacy.eyebrow": "Privacy-First Architecture",
+          "privacy.title": "Your Home Address Never Leaves Your Phone",
+          "privacy.desc": "Fluvio separates sensitive location geometry from your cloud backup. Your Home address and GPS route coordinates are encrypted locally with AES-256 using your device’s hardware-backed Keychain or Keystore—never uploaded to our servers.",
+          "privacy.cta": "Read Full Privacy Policy",
+          "privacy.p1.title": "AES-256 On-Device Storage",
+          "privacy.p1.desc": "Only per-leg mile totals, packages, and expenses sync to your encrypted cloud backup—never raw coordinates or Home addresses.",
+          "privacy.p2.title": "No Ads, No Data Brokers",
+          "privacy.p2.desc": "Zero third-party advertising SDKs, zero cross-app tracking, and zero selling of driver mileage or earnings records.",
+          "privacy.p3.title": "Instant In-App Account Deletion",
+          "privacy.p3.desc": "Permanently wipe local device storage or delete your entire account and cloud backup inside Settings anytime.",
+          "faq.eyebrow": "Common Questions",
+          "faq.title": "Frequently Asked Questions",
+          "faq.sub": "Transparent answers about driver privacy, manual trip logging, IRS tax exports, and full account control.",
+          "faq.moreBtn": "Visit Full Support Center",
+          "faq.1.q": "Is my home address or GPS route shared or uploaded to the cloud?",
+          "faq.1.a": "No. Your saved Home (“Mi casa”) address and raw GPS coordinates are stored encrypted with AES-256 exclusively on your phone. Only aggregated mile totals per leg, package counts, expenses, and resume info are backed up to your private account—never your home address or route points, and never on exported Driver CVs.",
+          "faq.2.q": "Can I log trips manually if I forget to turn on GPS?",
+          "faq.2.a": "Yes. You can record manual trips, miles, notes, delivered and cancelled package counts, stops, and daily expenses anytime. All manual entries automatically update your weekly net profit balance and appear in your PDF and CSV exports.",
+          "faq.3.q": "How do IRS tax deduction estimates and PDF/CSV exports work?",
+          "faq.3.a": "Fluvio calculates an estimated deduction using the IRS standard mileage rate for every work mile logged. In History, select any week, month, year, or custom date range to export a clean Master PDF report or an RFC-4180 CSV spreadsheet for your tax preparer. (Estimates are informational; consult your tax advisor for filing.)",
+          "faq.4.q": "Can I permanently delete my account and all stored data?",
+          "faq.4.a": "Yes. Inside the Fluvio app, open <strong>Settings &rarr; Account &rarr; Delete Account</strong> to permanently erase your profile, cloud backup, and local device records. If you no longer have the app installed, email <a href=\"mailto:support@fluviodrive.com\">support@fluviodrive.com</a> from your registered email address.",
+          "company.eyebrow": "Corporate Identity",
+          "company.title": "About Fluvio Tech LLC",
+          "company.sub": "Independent mobility and financial clarity software engineered for last-mile delivery professionals in the United States.",
+          "company.missionTitle": "Our Mission & Product Standards",
+          "company.missionP1": "<strong>Fluvio Tech LLC</strong> develops reliable, distraction-free mobile software that empowers independent parcel delivery drivers to accurately document IRS business mileage, control operating expenses, and understand their true net take-home earnings.",
+          "company.missionP2": "Available natively in English and Spanish for iOS and Android, Fluvio is built on transparent financial math, hardware-backed local encryption, and direct customer support.",
+          "company.infoTitle": "Official Company & Support Details",
+          "company.kEntity": "Legal Entity",
+          "company.kProduct": "Mobile Product",
+          "company.vProduct": "Fluvio (iOS & Android)",
+          "company.kDomain": "Official Website",
+          "company.kEmail": "Support Email",
+          "company.linkPrivacy": "Privacy Policy",
+          "company.linkSupport": "Support Center",
+          "footer.desc": "Mileage, expense, net profit, and verified driver resume platform built by Fluvio Tech LLC for independent delivery pros.",
+          "footer.colProduct": "Product",
+          "footer.colCompany": "Company & Legal",
+          "footer.copy": "© 2026 Fluvio Tech LLC. All rights reserved."
+        },
+        es: {
+          _title: "Fluvio por Fluvio Tech LLC — Control de Millas, Gastos y Ganancia Neta",
+          "nav.features": "Funciones",
+          "nav.how": "Cómo funciona",
+          "nav.privacy": "Privacidad",
+          "nav.faq": "Preguntas",
+          "nav.company": "Empresa",
+          "nav.support": "Soporte",
+          "nav.privacyPolicy": "Política de privacidad",
+          "nav.cta": "Obtener soporte",
+          "hero.eyebrow": "Fluvio Tech LLC · iOS y Android",
+          "hero.title": "Controla Cada Milla de Ruta.<br /><span class=\"grad-text\">Conoce Tu Ganancia Real.</span>",
+          "hero.lead": "Desarrollada por <strong>Fluvio Tech LLC</strong> para drivers independientes de paquetería. Registra millas laborales con GPS para tus impuestos del IRS, anota paquetes y gastos diarios y exporta reportes PDF y CSV en un toque.",
+          "hero.ctaPrimary": "Ver funciones",
+          "hero.ctaSecondary": "Contactar soporte",
+          "hero.soon": "App Store y Google Play · Muy pronto",
+          "hero.badge1": "iOS y Android",
+          "hero.badge2": "Reportes para IRS",
+          "hero.badge3": "Privacidad local",
+          "preview.active": "En ruta",
+          "preview.todayLabel": "Millas de hoy",
+          "preview.irs": "$60.48 Deducción IRS",
+          "preview.leg1": "Warehouse",
+          "preview.leg2": "Entregas",
+          "preview.leg3": "Regreso",
+          "preview.weeklyLabel": "Balance semanal neto",
+          "preview.margin": "83.6% Neto",
+          "preview.formula": "$870.00 Bruto &minus; <span class=\"exp-val\">$142.50 Gastos</span> = <span class=\"net-val\">$727.50 Neto (83.6%)</span>",
+          "preview.score": "98/100 Fluvio Score",
+          "preview.scoreSub": "Perfil verificado de driver",
+          "preview.cv": "CV PDF",
+          "preview.vanTag": "Última milla",
+          "preview.stat1Val": "AES-256",
+          "preview.stat1Lbl": "Tu casa queda en tu teléfono",
+          "preview.stat2Val": "PDF / CSV",
+          "preview.stat2Lbl": "Exportación fiscal en 1 toque",
+          "strip.1.title": "Millaje GPS automático",
+          "strip.1.desc": "Registro en segundo plano del warehouse a tu última parada y regreso.",
+          "strip.2.title": "3 modos flexibles de pago",
+          "strip.2.desc": "Calcula ingresos automáticamente por paquete, por parada o tarifa fija.",
+          "strip.3.title": "PDF y CSV fiscales en 1 toque",
+          "strip.3.desc": "Resúmenes listos para tu contador y hojas CSV RFC-4180 al instante.",
+          "strip.4.title": "Protección total de Mi casa",
+          "strip.4.desc": "Tu dirección de hogar y trazos GPS se cifran únicamente en tu teléfono.",
+          "features.eyebrow": "Herramientas para Drivers",
+          "features.title": "Todo lo que un Driver Independiente Necesita",
+          "features.sub": "Reemplaza libretas y hojas de cálculo con una app móvil rápida diseñada para rutas diarias de paquetería, deducciones del IRS y ganancia neta real.",
+          "features.1.title": "Millaje GPS automático y manual",
+          "features.1.desc": "Mide toda tu jornada—de casa al warehouse, en ruta y de regreso—incluso con la pantalla bloqueada, o agrega trayectos manuales cuando quieras.",
+          "features.2.title": "Deducción fiscal estimada del IRS",
+          "features.2.desc": "Consulta en tiempo real tu deducción estándar estimada del IRS por jornada y periodo, con comprobantes PDF individuales y mapas Claro o Satélite.",
+          "features.3.title": "Gastos diarios y ganancia neta semanal",
+          "features.3.desc": "Registra gasolina, peajes, mantenimiento y comida al día. Visualiza tu ganancia neta semanal (Bruto − Gastos = Neto) y exporta PDF maestro o CSV.",
+          "features.4.title": "Paquetes entregados y 3 modos de pago",
+          "features.4.desc": "Anota paquetes entregados, cancelados y paradas completadas al cierre. Calcula el ingreso bruto automáticamente por paquete, por parada o por ruta.",
+          "features.5.title": "Hoja de vida verificada y Fluvio Score",
+          "features.5.desc": "Crea tu perfil profesional (vehículo, experiencia, plataformas y disponibilidad), obtén tu Fluvio Score verificado 0–100 y exporta tu CV en PDF de 1 página.",
+          "features.6.title": "Privacidad estricta de Mi casa y control total",
+          "features.6.desc": "Tu dirección de «Mi casa» y puntos GPS quedan cifrados con AES-256 solo en tu dispositivo; nunca suben a la nube ni aparecen en tu CV compartido.",
+          "how.eyebrow": "Flujo en 3 Pasos",
+          "how.title": "Cómo funciona Fluvio en cada jornada",
+          "how.sub": "Configura tu vehículo y tarifa en menos de 60 segundos y enfócate en manejar mientras Fluvio lleva las cuentas.",
+          "how.1.step": "PASO 01",
+          "how.1.title": "Configura tu tarifa y empieza a conducir",
+          "how.1.desc": "Elige pago por paquete, por parada o tarifa fija, programa tu horario automático si lo deseas y toca Iniciar trayecto para medir millas con precisión.",
+          "how.2.step": "PASO 02",
+          "how.2.title": "Registra paquetes y gastos del día",
+          "how.2.desc": "Al terminar tus entregas, ingresa paquetes entregados, cancelados y gastos de combustible o ruta para ver tu ganancia neta real al instante.",
+          "how.3.step": "PASO 03",
+          "how.3.title": "Exporta reportes y haz crecer tu Score",
+          "how.3.desc": "Descarga resúmenes PDF y CSV semanales, mensuales o anuales para tus taxes, y exporta tu CV profesional de 1 página con tu Fluvio Score.",
+          "privacy.eyebrow": "Arquitectura de Privacidad",
+          "privacy.title": "Tu dirección de casa nunca sale de tu teléfono",
+          "privacy.desc": "Fluvio separa tu ubicación privada de tu respaldo en la nube. Tu dirección «Mi casa» y coordenadas GPS se cifran localmente con AES-256 usando Keychain o Keystore del sistema, sin subirse jamás a nuestros servidores.",
+          "privacy.cta": "Leer política de privacidad completa",
+          "privacy.p1.title": "Cifrado local AES-256",
+          "privacy.p1.desc": "Solo los totales de millas por tramo, paquetes y gastos se respaldan en la nube; nunca tus coordenadas ni la dirección de tu hogar.",
+          "privacy.p2.title": "Sin anuncios ni venta de datos",
+          "privacy.p2.desc": "Cero SDKs publicitarios, cero rastreo entre aplicaciones y cero venta de historial de millas o ingresos de conductores.",
+          "privacy.p3.title": "Eliminación inmediata en la app",
+          "privacy.p3.desc": "Borra tus datos locales o elimina tu cuenta y todo tu respaldo en la nube directamente desde Ajustes en cualquier momento.",
+          "faq.eyebrow": "Dudas Frecuentes",
+          "faq.title": "Preguntas frecuentes",
+          "faq.sub": "Respuestas claras sobre privacidad del hogar, trayectos manuales, exportaciones fiscales y control de cuenta.",
+          "faq.moreBtn": "Ir al centro de soporte completo",
+          "faq.1.q": "¿Mi dirección de casa o mis rutas GPS se suben a la nube?",
+          "faq.1.a": "No. Tu dirección de «Mi casa» y tus puntos GPS se guardan cifrados con AES-256 únicamente en tu teléfono. Solo los totales de millas por tramo, paquetes, gastos y hoja de vida se respaldan en tu cuenta privada; nunca tu dirección ni coordenadas, y tampoco aparecen en tu CV exportado.",
+          "faq.2.q": "¿Puedo agregar trayectos manualmente si olvidé encender el GPS?",
+          "faq.2.a": "Sí. Puedes registrar millas manuales, notas, paquetes entregados y cancelados, paradas y gastos diarios cuando quieras. Todo se suma automáticamente a tu balance semanal neto y a tus reportes PDF y CSV.",
+          "faq.3.q": "¿Cómo funcionan el estimado del IRS y las exportaciones PDF y CSV?",
+          "faq.3.a": "Fluvio calcula una deducción estimada con la tarifa estándar del IRS por cada milla laboral registrada. En Historial puedes elegir semana, mes, año o fechas personalizadas para exportar un PDF maestro o CSV RFC-4180 listo para tu preparador de impuestos. (Es un estimado informativo; consulta a tu contador.)",
+          "faq.4.q": "¿Puedo eliminar mi cuenta y todos mis datos almacenados?",
+          "faq.4.a": "Sí. Dentro de la app abre <strong>Ajustes &rarr; Cuenta &rarr; Eliminar mi cuenta</strong> para borrar de forma permanente tu perfil, respaldo en la nube y datos del teléfono. Si ya no tienes la app, escríbenos desde tu correo registrado a <a href=\"mailto:support@fluviodrive.com\">support@fluviodrive.com</a>.",
+          "company.eyebrow": "Identidad Corporativa",
+          "company.title": "Sobre Fluvio Tech LLC",
+          "company.sub": "Software móvil independiente diseñado específicamente para profesionales de entregas de última milla en Estados Unidos.",
+          "company.missionTitle": "Nuestra misión y estándares",
+          "company.missionP1": "<strong>Fluvio Tech LLC</strong> crea herramientas móviles confiables y sin distracciones para que los drivers independientes documenten con exactitud sus millas deducibles del IRS, controlen sus gastos operativos y conozcan su ganancia neta real.",
+          "company.missionP2": "Disponible en inglés y español para iOS y Android, Fluvio combina cálculos financieros transparentes, cifrado local respaldado por hardware y soporte directo.",
+          "company.infoTitle": "Datos oficiales de empresa y soporte",
+          "company.kEntity": "Entidad legal",
+          "company.kProduct": "Aplicación móvil",
+          "company.vProduct": "Fluvio (iOS y Android)",
+          "company.kDomain": "Sitio web oficial",
+          "company.kEmail": "Email de soporte",
+          "company.linkPrivacy": "Política de privacidad",
+          "company.linkSupport": "Centro de soporte",
+          "footer.desc": "Plataforma de millas, gastos, ganancia neta y hoja de vida verificada creada por Fluvio Tech LLC para drivers independientes.",
+          "footer.colProduct": "Producto",
+          "footer.colCompany": "Empresa y Legal",
+          "footer.copy": "© 2026 Fluvio Tech LLC. Todos los derechos reservados."
+        }
+      };
+
+      var header = document.getElementById("site-header");
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 12) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      }, { passive: true });
+
+      var menuBtn = document.getElementById("menu-toggle");
+      var drawer = document.getElementById("mobile-drawer");
+      menuBtn.addEventListener("click", function () {
+        var isOpen = drawer.classList.toggle("open");
+        menuBtn.setAttribute("aria-expanded", String(isOpen));
+      });
+      drawer.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          drawer.classList.remove("open");
+          menuBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      var faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach(function (item) {
+        var trigger = item.querySelector(".faq-trigger");
+        trigger.addEventListener("click", function () {
+          var currentlyOpen = item.getAttribute("data-open") === "true";
+          faqItems.forEach(function (other) {
+            other.setAttribute("data-open", "false");
+            other.querySelector(".faq-trigger").setAttribute("aria-expanded", "false");
+          });
+          if (!currentlyOpen) {
+            item.setAttribute("data-open", "true");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      var langButtons = document.querySelectorAll("[data-set-lang]");
+      function applyLang(lang, persist, animate) {
+        var dict = COPY[lang] || COPY.en;
+        var swap = function () {
+          document.documentElement.lang = lang;
+          document.title = dict._title;
+          document.querySelectorAll("[data-i18n]").forEach(function (el) {
+            var key = el.getAttribute("data-i18n");
+            if (dict[key] !== undefined) el.textContent = dict[key];
+          });
+          document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+            var key = el.getAttribute("data-i18n-html");
+            if (dict[key] !== undefined) el.innerHTML = dict[key];
+          });
+          langButtons.forEach(function (btn) {
+            btn.setAttribute("aria-pressed", String(btn.getAttribute("data-set-lang") === lang));
+          });
+          if (persist) {
+            try { localStorage.setItem("fluvio-lang", lang); } catch (e) {}
+          }
+        };
+
+        if (animate) {
+          document.body.classList.add("lang-switching");
+          window.setTimeout(function () {
+            swap();
+            document.body.classList.remove("lang-switching");
+          }, 110);
+        } else {
+          swap();
+        }
+      }
+
+      langButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var target = this.getAttribute("data-set-lang");
+          if (document.documentElement.lang !== target) {
+            applyLang(target, true, true);
+          }
+        });
+      });
+
+      var urlLang = new URLSearchParams(window.location.search).get("lang");
+      if (urlLang === "es") {
+        applyLang("es", false, false);
+      } else {
+        applyLang("en", false, false);
+      }
+    })();
+  </script>
 </body>
 </html>
